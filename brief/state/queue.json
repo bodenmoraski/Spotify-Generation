@@ -7475,7 +7475,7 @@
         "2026-11-29",
         "2026-12-18"
       ],
-      "reviews_done": 3,
+      "reviews_done": 4,
       "retired": false,
       "missed": false,
       "source": "gnews_world_in"
@@ -7492,7 +7492,7 @@
         "2026-11-29",
         "2026-12-18"
       ],
-      "reviews_done": 3,
+      "reviews_done": 4,
       "retired": false,
       "missed": false,
       "source": "gnews_world_ke"
@@ -7526,7 +7526,7 @@
         "2026-11-29",
         "2026-12-18"
       ],
-      "reviews_done": 3,
+      "reviews_done": 4,
       "retired": false,
       "missed": false,
       "source": "arxiv_cs"
@@ -7560,7 +7560,7 @@
         "2026-11-29",
         "2026-12-18"
       ],
-      "reviews_done": 3,
+      "reviews_done": 4,
       "retired": false,
       "missed": false,
       "source": "The Learning Scientists"
@@ -9633,6 +9633,142 @@
         "2026-12-05",
         "2026-12-14",
         "2027-01-02"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "LessWrong"
+    },
+    {
+      "id": "d9cdc9eb428d69c542db16db3bd9df028d8c6913",
+      "title": "Can America grow its way out of debt?",
+      "one_line": "Cowen rebuts Wolfers on AI growth vs debt, with concrete fiscal arithmetic.",
+      "ingested_date": "2026-11-29",
+      "review_dates": [
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-06",
+        "2026-12-15",
+        "2027-01-03"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Marginal Revolution"
+    },
+    {
+      "id": "01979e37d0a3753530e49a973e8f4444ed632948",
+      "title": "« Дуже великий компроміс »: Зеленський підтвердив готовність України до припинення вогню по поточній лінії фронту – Al Jazeera / vlasti . net",
+      "one_line": "Ceasefire along current front line would be a major strategic shift in the war.",
+      "ingested_date": "2026-11-29",
+      "review_dates": [
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-06",
+        "2026-12-15",
+        "2027-01-03"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gdelt_geopolitics"
+    },
+    {
+      "id": "0cf3b20b9a0a050be034792d04ef35f2e0ab8195",
+      "title": "Mecca pact in action: Pakistan to deploy troops in Saudi Arabia amid Houthi attacks",
+      "one_line": "Notable alliance shift, but thin headline with little analytical depth.",
+      "ingested_date": "2026-11-29",
+      "review_dates": [
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-06",
+        "2026-12-15",
+        "2027-01-03"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_in"
+    },
+    {
+      "id": "8a17412a14f6bdd66f60925bf8d46ebe50da9b59",
+      "title": "Da governança à geopolítica, a concentração de forças e os pactos de lealdade entre os poderosos encontram resistência na formação de alianças horizontais, escreve a psicanalista Maria Homem. Leia o texto completo pelo link na bio #PipeDayOff",
+      "one_line": "Instagram teaser for a psychoanalyst's op-ed; no substantive argument in excerpt.",
+      "ingested_date": "2026-11-29",
+      "review_dates": [
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-06",
+        "2026-12-15",
+        "2027-01-03"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_br"
+    },
+    {
+      "id": "e95347582a8fa1730d46204e48a59d43fecdf0d7",
+      "title": "ECOWAS, AfDB Launch Regional Rice Value Chain Development",
+      "one_line": "Institutional launch announcement with no argument or new insight.",
+      "ingested_date": "2026-11-29",
+      "review_dates": [
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-06",
+        "2026-12-15",
+        "2027-01-03"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_ke"
+    },
+    {
+      "id": "5fbbd29361577a677703b6e19c48df8e77302f5f",
+      "title": "The Beach Boys’ Mike Love Dies at 85",
+      "one_line": "Obituary of a famous musician; recency/celebrity, no new argument or reframing.",
+      "ingested_date": "2026-11-29",
+      "review_dates": [
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-06",
+        "2026-12-15",
+        "2027-01-03"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Pitchfork"
+    },
+    {
+      "id": "0d6e6d24665dcd6805371385161d874a313449b9",
+      "title": "Heat Can Kill. It Can Also Heal",
+      "one_line": "Reframes heat as a therapeutic tool, not just a hazard; curious generalist appeal.",
+      "ingested_date": "2026-11-29",
+      "review_dates": [
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-06",
+        "2026-12-15",
+        "2027-01-03"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Nautilus"
+    },
+    {
+      "id": "d2d5c7db89c114898f65df4b63845033b48e49e1",
+      "title": "Comments on Anthropic's Strategy",
+      "one_line": "Detailed critique reframing Anthropic's race-then-pause strategy as flawed.",
+      "ingested_date": "2026-11-29",
+      "review_dates": [
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-06",
+        "2026-12-15",
+        "2027-01-03"
       ],
       "reviews_done": 0,
       "retired": false,
