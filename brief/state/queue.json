@@ -7577,7 +7577,7 @@
         "2026-11-30",
         "2026-12-19"
       ],
-      "reviews_done": 2,
+      "reviews_done": 3,
       "retired": false,
       "missed": false,
       "source": "LessWrong"
@@ -7611,7 +7611,7 @@
         "2026-11-30",
         "2026-12-19"
       ],
-      "reviews_done": 2,
+      "reviews_done": 3,
       "retired": false,
       "missed": false,
       "source": "Interconnects"
@@ -7662,7 +7662,7 @@
         "2026-11-30",
         "2026-12-19"
       ],
-      "reviews_done": 2,
+      "reviews_done": 3,
       "retired": false,
       "missed": false,
       "source": "The Paris Review"
@@ -7696,7 +7696,7 @@
         "2026-11-30",
         "2026-12-19"
       ],
-      "reviews_done": 2,
+      "reviews_done": 3,
       "retired": false,
       "missed": false,
       "source": "Aeon"
@@ -9774,6 +9774,159 @@
       "retired": false,
       "missed": false,
       "source": "LessWrong"
+    },
+    {
+      "id": "65213377a78b7bd9792a6290e1b5264b33770a72",
+      "title": "At fixed perplexity, open weight models improve 52% (95% CI: 35% - 75%) as fast as the open weight frontier.",
+      "one_line": "Quantifies how much perplexity caps could slow AI progress, reframing a governance proposal.",
+      "ingested_date": "2026-11-30",
+      "review_dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-16",
+        "2027-01-04"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "LessWrong"
+    },
+    {
+      "id": "544a71ff057099fe70a75e41f217a6d1fedb4745",
+      "title": "Sahel insurgents turn cheap drones against armies and Africa Corps",
+      "one_line": "Cheap drones reshaping asymmetric power in Sahel; a real strategic shift worth understanding.",
+      "ingested_date": "2026-11-30",
+      "review_dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-16",
+        "2027-01-04"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_ke"
+    },
+    {
+      "id": "1b1b7ba59bb26b82e1df5fe002264d4523a594ce",
+      "title": "Awfully Glam: Elizabeth Jane Howard and the Cazalet Chronicles",
+      "one_line": "Tolentino on Howard's sensory craft and repressed English family life; a real critical point of view.",
+      "ingested_date": "2026-11-30",
+      "review_dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-16",
+        "2027-01-04"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "The Paris Review"
+    },
+    {
+      "id": "94f2d449448155ed718667824b0ff51fd18fc944",
+      "title": "On Eastern Storytelling, Jung, and Creating Complex Characters",
+      "one_line": "Reframes character depth via Jungian shadow and Eastern harmonization; portable craft idea.",
+      "ingested_date": "2026-11-30",
+      "review_dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-16",
+        "2027-01-04"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Literary Hub"
+    },
+    {
+      "id": "07e7303b15fb1a947e6cbd77c8c515d29aeb8a79",
+      "title": "Japan looks to India’s shipyards to build naval vessels as it faces capacity crunch",
+      "one_line": "Rare defense-industrial shift: Japan outsourcing warship construction to India signals strategic realignment.",
+      "ingested_date": "2026-11-30",
+      "review_dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-16",
+        "2027-01-04"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_in"
+    },
+    {
+      "id": "840d70bd84bb405571cc6a044aadad4b0fb97678",
+      "title": "Bengal and Its Forgotten Maritime History | Bengal and its maritime imagination : The forgotten waters of our history",
+      "one_line": "Reframes Bengal's identity around forgotten maritime past; modest but real reframing.",
+      "ingested_date": "2026-11-30",
+      "review_dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-16",
+        "2027-01-04"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gdelt_geopolitics"
+    },
+    {
+      "id": "41d14df264370a1ff04696b5b9b0b7f0e3ab93a0",
+      "title": "The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility -- by Zachary Ward",
+      "one_line": "Thirteen-test empirical takedown of Clark's genetic-inheritance model of social mobility.",
+      "ingested_date": "2026-11-30",
+      "review_dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-16",
+        "2027-01-04"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "NBER"
+    },
+    {
+      "id": "51db6e13470c6c0cdd3d41e1436cce8403480711",
+      "title": "Does Behavior Emerge From Beyond the Physical World?",
+      "one_line": "Levin arguing behavior may transcend physical substrate is a genuinely provocative reframe.",
+      "ingested_date": "2026-11-30",
+      "review_dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-16",
+        "2027-01-04"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Quanta Magazine"
+    },
+    {
+      "id": "8f8d617df7c25ef12218f6477c02982d3586a819",
+      "title": "The invention of the supermarket",
+      "one_line": "Reframes supermarket anonymity as a feature, not a bug—portable historical insight.",
+      "ingested_date": "2026-11-30",
+      "review_dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-16",
+        "2027-01-04"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Works in Progress"
     }
   ]
 }
