@@ -1,150 +1,6 @@
 {
   "items": [
     {
-      "id": "0abb917ede7ad05879d23cf41a8b2d3fa571bd24",
-      "title": "Coffeehouses and the Scientific Revolution",
-      "title_norm": "coffeehouses and the scientific revolution",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/coffeehouses-and-the-scientific-revolution.html?utm_source=rss&utm_medium=rss&utm_campaign=coffeehouses-and-the-scientific-revolution",
-      "covered_date": "2026-11-16",
-      "one_line": "Causal evidence that coffeehouses drove applied science reframes how knowledge production works."
-    },
-    {
-      "id": "410923f6c3e27ca0733004b57ec4dc75a3835549",
-      "title": "The Siren Song of the Inside Game",
-      "title_norm": "the siren song of the inside game",
-      "url": "https://www.lesswrong.com/posts/GSseMxyeJmqQgKQi4/the-siren-song-of-the-inside-game",
-      "covered_date": "2026-11-16",
-      "one_line": "Structural argument that AI safety overinvests in insider access vs. outside pressure."
-    },
-    {
-      "id": "3931090c3c84195baeac9aa874a58e0605ff6eb4",
-      "title": "MOFCOM's New Rules: Digging For Leverage",
-      "title_norm": "mofcom s new rules digging for leverage",
-      "url": "https://www.chinatalk.media/p/mofcoms-new-weapons-of-mass-construction",
-      "covered_date": "2026-11-16",
-      "one_line": "Reframes China's export controls as a broad leverage playbook beyond rare earths."
-    },
-    {
-      "id": "87d7014c15ee68a3a258e4931bcaef4b31534b44",
-      "title": "A step toward defining the Standard Model on a lattice",
-      "title_norm": "a step toward defining the standard model on a lattice",
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "covered_date": "2026-11-16",
-      "one_line": "Lattice SM definition is a real physics idea; AI-assisted proof angle adds interest."
-    },
-    {
-      "id": "ce05fa4d7169f6dc6206059bcb663b6e5330071e",
-      "title": "The Gatekeepers: Dispatch from an Israeli Jail",
-      "title_norm": "the gatekeepers dispatch from an israeli jail",
-      "url": "https://www.theparisreview.org/blog/2026/11/16/gatekeepers-israeli-detention-palestine-jasper-nathaniel/",
-      "covered_date": "2026-11-16",
-      "one_line": "On-the-ground reportage reframes occupation through the mundane violence of a gate."
-    },
-    {
-      "id": "ab673588a450576c7db17ad08327233394cce973",
-      "title": "Ocean Vuong on \u00c1gota Krist\u00f3f\u2019s The Notebook Trilogy",
-      "title_norm": "ocean vuong on \u00e1gota krist\u00f3f s the notebook trilogy",
-      "url": "https://lithub.com/ocean-vuong-on-agota-kristofs-the-notebook-trilogy/",
-      "covered_date": "2026-11-16",
-      "one_line": "Vuong's Benjamin-inflected reading of Krist\u00f3f offers a genuine reframing of her spare prose."
-    },
-    {
-      "id": "ee9a743020c0f0509c8f793d76b6b5e14e39fe65",
-      "title": "Monetary policy in a Phelps\u2013Winter Economy -- by Bruce C. Greenwald, Joseph E. Stiglitz",
-      "title_norm": "monetary policy in a phelps winter economy by bruce c greenwald joseph e stiglitz",
-      "url": "https://www.nber.org/papers/w36008#fromrss",
-      "covered_date": "2026-11-16",
-      "one_line": "Reframes rate hikes as potentially inflationary via customer markets, challenging core policy prior."
-    },
-    {
-      "id": "34893789ad9da21dde9aad993cdf2bae196c5164",
-      "title": "The horse made the state",
-      "title_norm": "the horse made the state",
-      "url": "https://aeon.co/essays/the-origins-of-the-state-are-not-agrarian-but-pastoralist",
-      "covered_date": "2026-11-16",
-      "one_line": "Reframes state formation around mobility and conquest, not grain surpluses."
-    },
-    {
-      "id": "1b136b0240f95267c7500a65613b8b624f11b71b",
-      "title": "What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.",
-      "title_norm": "what makes up the cosmos a 20 year survey hints that something is missing",
-      "url": "https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/",
-      "covered_date": "2026-11-16",
-      "one_line": "Dark energy survey hints at missing cosmic component, reframing cosmology's standard model."
-    },
-    {
-      "id": "d6c710a2bbed24874240fd3294686eecebc5f8ec",
-      "title": "BIS Takes on Compute Leakage",
-      "title_norm": "bis takes on compute leakage",
-      "url": "https://www.chinatalk.media/p/bis-finally-takes-a-stand",
-      "covered_date": "2026-11-17",
-      "one_line": "Export-control rule closing cloud compute loophole; real analysis of enforcement gaps and escalation."
-    },
-    {
-      "id": "90a5d83ca80d8f20c1220967e6ce0286974ffd61",
-      "title": "Emancipatory Taxation",
-      "title_norm": "emancipatory taxation",
-      "url": "https://www.nplusonemag.com/online-only/election-special/emancipatory-taxation/",
-      "covered_date": "2026-11-17",
-      "one_line": "Argues taxation as emancipatory political project, reframing fiscal policy beyond revenue."
-    },
-    {
-      "id": "d8a26a098b046340952d2f951284ab27c9e2c3ef",
-      "title": "The economics of Jensen Huang",
-      "title_norm": "the economics of jensen huang",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/the-economics-of-jensen-huang.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-jensen-huang",
-      "covered_date": "2026-11-17",
-      "one_line": "Reframes CEO success: indispensable leaders signal organizational failure, not just triumph."
-    },
-    {
-      "id": "32a543cd063ef4a93fb820cd522cba247cfa957f",
-      "title": "Slaves and Other \u201cArtificial Intelligences\u201d: What the Classics Warn Us About AI",
-      "title_norm": "slaves and other artificial intelligences what the classics warn us about ai",
-      "url": "https://www.publicbooks.org/slaves-and-other-artificial-intelligences-what-the-classics-warn-us-about-ai/",
-      "covered_date": "2026-11-17",
-      "one_line": "Classics lens reframes AI as tool-and-slave lineage, a genuinely fresh argument."
-    },
-    {
-      "id": "51a02e0daa40069d6e733a7e28f6dfca6d77ee7e",
-      "title": "What should AI be to us?",
-      "title_norm": "what should ai be to us",
-      "url": "https://www.transformernews.ai/p/what-should-ai-be-to-us",
-      "covered_date": "2026-11-17",
-      "one_line": "Reframes AI consciousness debate around belief and consequences, not just metaphysics."
-    },
-    {
-      "id": "9b69f04fe68c1fc09e2ea880db74697d844e6019",
-      "title": "Why I Had to Write My Memoir Under a Pseudonym",
-      "title_norm": "why i had to write my memoir under a pseudonym",
-      "url": "https://lithub.com/why-i-had-to-write-my-memoir-under-a-pseudonym/",
-      "covered_date": "2026-11-17",
-      "one_line": "Sharp first-person argument on pseudonyms, stigma, and academic conservatism; reframes identity cost."
-    },
-    {
-      "id": "89f74e80377b91956d47bc4d2c0ca376649f9c9c",
-      "title": "Embedding Cosine Measures Text Length Before It Measures Homogenization",
-      "title_norm": "embedding cosine measures text length before it measures homogenization",
-      "url": "https://arxiv.org/abs/2611.21519v1",
-      "covered_date": "2026-11-17",
-      "one_line": "Methodological takedown: a popular homogenization metric mostly measures text length, invalidating prior claims."
-    },
-    {
-      "id": "35e52c2f72f1f0b2d77126de1a2cc39106ddfd13",
-      "title": "Read More Facts and Fewer Theories",
-      "title_norm": "read more facts and fewer theories",
-      "url": "https://www.lesswrong.com/posts/xyFdGGJ6Ckdnrqnsp/read-more-facts-and-fewer-theories",
-      "covered_date": "2026-11-17",
-      "one_line": "Argues facts beat grand theories; a portable epistemic corrective worth hearing."
-    },
-    {
-      "id": "78c2a2ff32f4c0c81317ebd12e3b1f2a660fabcc",
-      "title": "Catwalks and crackdowns",
-      "title_norm": "catwalks and crackdowns",
-      "url": "https://aeon.co/essays/its-not-political-the-young-fashionistas-of-tehran",
-      "covered_date": "2026-11-17",
-      "one_line": "Reframes Iranian women's dress as mass civil disobedience, not victimhood."
-    },
-    {
       "id": "d63f314df40d11b6a45bd9cc6fec2f351bdadef2",
       "title": "A lab employee's guide to raising concerns",
       "title_norm": "a lab employee s guide to raising concerns",
@@ -999,6 +855,78 @@
       "url": "https://worksinprogress.co/issue/the-invention-of-supermarket/",
       "covered_date": "2026-11-30",
       "one_line": "Reframes supermarket anonymity as a feature, not a bug\u2014portable historical insight."
+    },
+    {
+      "id": "2a47e159e8cd66ebb9fafd8c4c5d5a0d9d30b69f",
+      "title": "Testing Greg Clark\u2019s views on genetics and social status",
+      "title_norm": "testing greg clark s views on genetics and social status",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html?utm_source=rss&utm_medium=rss&utm_campaign=testing-greg-clarks-views-on-genetics-and-social-status",
+      "covered_date": "2026-12-02",
+      "one_line": "Large-data test refutes Clark's genetic-inheritance model of social mobility, favoring environment."
+    },
+    {
+      "id": "19fc091589491b816c89edc62d4036c0b981d304",
+      "title": "Why is pop culture dying?",
+      "title_norm": "why is pop culture dying",
+      "url": "https://worksinprogress.co/issue/why-is-pop-culture-dying/",
+      "covered_date": "2026-12-02",
+      "one_line": "Provocative thesis on internet fragmenting shared culture; worth a listen."
+    },
+    {
+      "id": "b26448e5857419974dd3c2127338d4f7af2e6738",
+      "title": "No Surrender",
+      "title_norm": "no surrender",
+      "url": "https://www.nplusonemag.com/online-only/online-only/no-surrender-2/",
+      "covered_date": "2026-12-02",
+      "one_line": "Firsthand essay on Serbian student protests rejecting victimhood identity politics."
+    },
+    {
+      "id": "0858f9f45a777d426f92e0475301ebe9003a7c2f",
+      "title": "Why 2028 will be the AI election",
+      "title_norm": "why 2028 will be the ai election",
+      "url": "https://www.transformernews.ai/p/why-2028-will-be-the-ai-election",
+      "covered_date": "2026-12-02",
+      "one_line": "Speculative 2028 election scenario reframes AI as a political fault line worth pondering."
+    },
+    {
+      "id": "a1cf86a5fb3bef68e56987b46e5de2df7f30d3ae",
+      "title": "2026 was the Year of the Classicist",
+      "title_norm": "2026 was the year of the classicist",
+      "url": "https://lithub.com/2026-was-the-year-of-the-classicist/",
+      "covered_date": "2026-12-02",
+      "one_line": "Argues classicist revival exposes right's aesthetic nostalgia vs. real scholarship; reframes a cultural moment."
+    },
+    {
+      "id": "32f300015a9033fe94b3f5049fde5652f42146a6",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "title_norm": "cellgemma predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "covered_date": "2026-12-02",
+      "one_line": "Applied ML result in cancer biology, but announcement-style with no substantive claims."
+    },
+    {
+      "id": "f8eb33ed3bc72fc2a263066ec9613eb0bfa320fa",
+      "title": "Food Systems and the Wealth of Nations: Food, Nitrogen, People and Power over Twelve Thousand Years -- by Jeffrey D. Sachs",
+      "title_norm": "food systems and the wealth of nations food nitrogen people and power over twelve thousand years by jeffrey d sachs",
+      "url": "https://www.nber.org/papers/w36062#fromrss",
+      "covered_date": "2026-12-02",
+      "one_line": "Nitrogen-replacement framing reframes 12,000 years of state formation and urban geography."
+    },
+    {
+      "id": "3b5f6076b1b8e3958e1a67edd901b9b3f9e532b9",
+      "title": "Spook Heuristics",
+      "title_norm": "spook heuristics",
+      "url": "https://www.lesswrong.com/posts/LDm4hBpAPDPqefbpT/spook-heuristics",
+      "covered_date": "2026-12-02",
+      "one_line": "Portable epistemic doctrine: track sources' lies, not just truths, to extract signal."
+    },
+    {
+      "id": "8df4568b1171b45ff80b7b750f1ea0020735f7ea",
+      "title": "What was coding?",
+      "title_norm": "what was coding",
+      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "covered_date": "2026-12-02",
+      "one_line": "Reframes coding as one historical phase of programming, not its essence."
     }
   ]
 }

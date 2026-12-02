@@ -7866,7 +7866,7 @@
         "2026-12-02",
         "2026-12-21"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Marginal Revolution"
@@ -7900,7 +7900,7 @@
         "2026-12-02",
         "2026-12-21"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "ChinaTalk"
@@ -7985,7 +7985,7 @@
         "2026-12-02",
         "2026-12-21"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Aeon"
@@ -8002,7 +8002,7 @@
         "2026-12-02",
         "2026-12-21"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Quanta Magazine"
@@ -9927,6 +9927,159 @@
       "retired": false,
       "missed": false,
       "source": "Works in Progress"
+    },
+    {
+      "id": "2a47e159e8cd66ebb9fafd8c4c5d5a0d9d30b69f",
+      "title": "Testing Greg Clark’s views on genetics and social status",
+      "one_line": "Large-data test refutes Clark's genetic-inheritance model of social mobility, favoring environment.",
+      "ingested_date": "2026-12-02",
+      "review_dates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-18",
+        "2027-01-06"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Marginal Revolution"
+    },
+    {
+      "id": "19fc091589491b816c89edc62d4036c0b981d304",
+      "title": "Why is pop culture dying?",
+      "one_line": "Provocative thesis on internet fragmenting shared culture; worth a listen.",
+      "ingested_date": "2026-12-02",
+      "review_dates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-18",
+        "2027-01-06"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Works in Progress"
+    },
+    {
+      "id": "b26448e5857419974dd3c2127338d4f7af2e6738",
+      "title": "No Surrender",
+      "one_line": "Firsthand essay on Serbian student protests rejecting victimhood identity politics.",
+      "ingested_date": "2026-12-02",
+      "review_dates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-18",
+        "2027-01-06"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "n+1"
+    },
+    {
+      "id": "0858f9f45a777d426f92e0475301ebe9003a7c2f",
+      "title": "Why 2028 will be the AI election",
+      "one_line": "Speculative 2028 election scenario reframes AI as a political fault line worth pondering.",
+      "ingested_date": "2026-12-02",
+      "review_dates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-18",
+        "2027-01-06"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Transformer"
+    },
+    {
+      "id": "a1cf86a5fb3bef68e56987b46e5de2df7f30d3ae",
+      "title": "2026 was the Year of the Classicist",
+      "one_line": "Argues classicist revival exposes right's aesthetic nostalgia vs. real scholarship; reframes a cultural moment.",
+      "ingested_date": "2026-12-02",
+      "review_dates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-18",
+        "2027-01-06"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Literary Hub"
+    },
+    {
+      "id": "32f300015a9033fe94b3f5049fde5652f42146a6",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "one_line": "Applied ML result in cancer biology, but announcement-style with no substantive claims.",
+      "ingested_date": "2026-12-02",
+      "review_dates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-18",
+        "2027-01-06"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Google DeepMind"
+    },
+    {
+      "id": "f8eb33ed3bc72fc2a263066ec9613eb0bfa320fa",
+      "title": "Food Systems and the Wealth of Nations: Food, Nitrogen, People and Power over Twelve Thousand Years -- by Jeffrey D. Sachs",
+      "one_line": "Nitrogen-replacement framing reframes 12,000 years of state formation and urban geography.",
+      "ingested_date": "2026-12-02",
+      "review_dates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-18",
+        "2027-01-06"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "NBER"
+    },
+    {
+      "id": "3b5f6076b1b8e3958e1a67edd901b9b3f9e532b9",
+      "title": "Spook Heuristics",
+      "one_line": "Portable epistemic doctrine: track sources' lies, not just truths, to extract signal.",
+      "ingested_date": "2026-12-02",
+      "review_dates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-18",
+        "2027-01-06"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "LessWrong"
+    },
+    {
+      "id": "8df4568b1171b45ff80b7b750f1ea0020735f7ea",
+      "title": "What was coding?",
+      "one_line": "Reframes coding as one historical phase of programming, not its essence.",
+      "ingested_date": "2026-12-02",
+      "review_dates": [
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-09",
+        "2026-12-18",
+        "2027-01-06"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Aeon"
     }
   ]
 }
