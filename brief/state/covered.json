@@ -1,78 +1,6 @@
 {
   "items": [
     {
-      "id": "d63f314df40d11b6a45bd9cc6fec2f351bdadef2",
-      "title": "A lab employee's guide to raising concerns",
-      "title_norm": "a lab employee s guide to raising concerns",
-      "url": "https://www.lesswrong.com/posts/JPwYH3hEfLhEDaNFp/a-lab-employee-s-guide-to-raising-concerns",
-      "covered_date": "2026-11-18",
-      "one_line": "Reframes individual lab employees as uniquely powerful whistleblowers, a concrete new argument."
-    },
-    {
-      "id": "64c2fbdbd00eeea7163b5f9a9308136c4fbe634d",
-      "title": "UK productivity update",
-      "title_norm": "uk productivity update",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/uk-productivity-update.html?utm_source=rss&utm_medium=rss&utm_campaign=uk-productivity-update",
-      "covered_date": "2026-11-18",
-      "one_line": "Strongest UK productivity growth since 2018 reframes the stagnation and immigration debates."
-    },
-    {
-      "id": "72b71dd25a9acb097e4ea5519257883692725c52",
-      "title": "Five Essential Books for Understanding the History of the U.S. Supreme Court",
-      "title_norm": "five essential books for understanding the history of the u s supreme court",
-      "url": "https://lithub.com/five-essential-books-for-understanding-the-history-of-the-u-s-supreme-court/",
-      "covered_date": "2026-11-18",
-      "one_line": "Reframes judicial supremacy as a modern invention, not founding intent."
-    },
-    {
-      "id": "2ed6612a734b63d1bb9bf94cfff54c4d8a148153",
-      "title": "The Simplest Way to Win Life-Changing Piles of Cash Every Week",
-      "title_norm": "the simplest way to win life changing piles of cash every week",
-      "url": "https://www.nplusonemag.com/online-only/book-review/the-simplest-way-to-win-life-changing-piles-of-cash-every-week/",
-      "covered_date": "2026-11-18",
-      "one_line": "Argues gambling harms stem from corporate extraction, not vice\u2014reframes a moralized debate."
-    },
-    {
-      "id": "d778f29bb014bf9668c3a39e7f93b3f6b729c6e4",
-      "title": "Draw Your Way Home: Nigeria\u2019s Unruly Women Artists",
-      "title_norm": "draw your way home nigeria s unruly women artists",
-      "url": "https://www.publicbooks.org/draw-your-way-home-nigerias-unruly-women-artists/",
-      "covered_date": "2026-11-18",
-      "one_line": "Reframes diaspora 'home' as relational, not geographic\u2014a portable, thought-provoking idea."
-    },
-    {
-      "id": "1913ddecca0d03f62767d74bcdd0ddfbc06b125f",
-      "title": "Good Alienation",
-      "title_norm": "good alienation",
-      "url": "https://thepointmag.com/criticism/good-alienation/",
-      "covered_date": "2026-11-18",
-      "one_line": "Part of an art-criticism symposium; niche but may reframe alienation as productive."
-    },
-    {
-      "id": "165f256efba8bf46e75125ae737a090b283641d8",
-      "title": "Inference after coding agents",
-      "title_norm": "inference after coding agents",
-      "url": "https://arxiv.org/abs/2611.23174v1",
-      "covered_date": "2026-11-18",
-      "one_line": "Coding agents inflate false-positive rates to 54-98%; proposes a replay-based correction."
-    },
-    {
-      "id": "b88ef9a8d7a4f6d4d67c995889cbca5c6b56d9bc",
-      "title": "The Speech Patterns of Psychoses",
-      "title_norm": "the speech patterns of psychoses",
-      "url": "https://nautil.us/the-speech-patterns-of-psychoses-1286780/",
-      "covered_date": "2026-11-18",
-      "one_line": "Linguistic markers of psychosis offer a genuinely fresh lens on mind and language."
-    },
-    {
-      "id": "d9c5cc586ddda437418a505db806e247b1b544d0",
-      "title": "How M.C. Escher\u2019s Art Creates Bizarre Mathematical Worlds",
-      "title_norm": "how m c escher s art creates bizarre mathematical worlds",
-      "url": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/",
-      "covered_date": "2026-11-18",
-      "one_line": "Escher's intuitive math offers a fresh angle on how artists discover structure."
-    },
-    {
       "id": "fea47fc0302153c811462aa1e88648b0fdbb5eed",
       "title": "The Anthropic IPO",
       "title_norm": "the anthropic ipo",
@@ -927,6 +855,78 @@
       "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
       "covered_date": "2026-12-02",
       "one_line": "Reframes coding as one historical phase of programming, not its essence."
+    },
+    {
+      "id": "2922c2c14343996cc17b7f80d332f969b293ea36",
+      "title": "If US AI slows down, what happens to Chinese AI?",
+      "title_norm": "if us ai slows down what happens to chinese ai",
+      "url": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
+      "covered_date": "2026-12-03",
+      "one_line": "Reframes unilateral US AI pacing as viable by analyzing how China would actually respond."
+    },
+    {
+      "id": "ba239cffd9e12966420725c985034247645a3368",
+      "title": "A New \u201cGrammar of Ornament\u201d",
+      "title_norm": "a new grammar of ornament",
+      "url": "https://www.lesswrong.com/posts/brxk4E3CpLAdySgvN/a-new-grammar-of-ornament",
+      "covered_date": "2026-12-03",
+      "one_line": "Reframes 'modern' aesthetics as a century-old default and argues for a successor to Bauhaus."
+    },
+    {
+      "id": "b3dd552008980f4a6ce5e488dbf3f454bb0531a9",
+      "title": "Podcast with Shruti Rajagopalan",
+      "title_norm": "podcast with shruti rajagopalan",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html?utm_source=rss&utm_medium=rss&utm_campaign=podcast-with-shruti-rajagopalan",
+      "covered_date": "2026-12-03",
+      "one_line": "Concrete thesis that no-strings grants to young Indian builders reshape an economy"
+    },
+    {
+      "id": "0866f17fa4126efd2b6b65966cdca4ded3b8457c",
+      "title": "We Have Always Lived Outside the Castle",
+      "title_norm": "we have always lived outside the castle",
+      "url": "https://www.publicbooks.org/we-have-always-lived-outside-the-castle/",
+      "covered_date": "2026-12-03",
+      "one_line": "Reframes 'feudalism' as modern metaphor, challenging assumptions about medieval life and power."
+    },
+    {
+      "id": "d7e8f357198c2cfff15883fe23bd990c93e39171",
+      "title": "\u201cNotes on Ethology\u201d",
+      "title_norm": "notes on ethology",
+      "url": "https://lithub.com/notes-on-ethology/",
+      "covered_date": "2026-12-03",
+      "one_line": "Alien-observer essay reframing human nature; clever conceit, modest payoff."
+    },
+    {
+      "id": "7f0c70a83e88e54d94a6dc6cd036465625a1c8c1",
+      "title": "To God: Esther Yi\u2019s Only Interview",
+      "title_norm": "to god esther yi s only interview",
+      "url": "https://www.theparisreview.org/blog/2026/12/02/esther-yi-to-god-collection-fiction-interview/",
+      "covered_date": "2026-12-03",
+      "one_line": "Interview framing and Yi's self-alienation fiction offer a real idea about writing and intimacy."
+    },
+    {
+      "id": "e8e10e3ee85cef261019d03c58bf164f8f12fa9e",
+      "title": "Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania -- by Youssef Benzarti, Santiago Garriga, Dar\u00edo Tortarolo",
+      "title_norm": "easy to collect costly to bear mobile money taxation and network spillovers in tanzania by youssef benzarti santiago garriga dar\u00edo tortarolo",
+      "url": "https://www.nber.org/papers/w36065#fromrss",
+      "covered_date": "2026-12-03",
+      "one_line": "Tax base shrinks on being taxed, not rate; network spillovers make it very costly."
+    },
+    {
+      "id": "d52dc134ecb4b947724a132af6cb071126147fde",
+      "title": "How the world wiped out smallpox for under two billion dollars",
+      "title_norm": "how the world wiped out smallpox for under two billion dollars",
+      "url": "https://worksinprogress.co/issue/how-the-world-wiped-out-smallpox/",
+      "covered_date": "2026-12-03",
+      "one_line": "Reframes global health achievement as cheap, contingent, and nearly missed."
+    },
+    {
+      "id": "5b5e86eb2edb5e061a1ee3a4efe36729e9812f7a",
+      "title": "With a Counterexample, Mathematicians Show That It\u2019s an Unfair World",
+      "title_norm": "with a counterexample mathematicians show that it s an unfair world",
+      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+      "covered_date": "2026-12-03",
+      "one_line": "Counterexample overturning a fairness conjecture is a genuinely reframing math result."
     }
   ]
 }
