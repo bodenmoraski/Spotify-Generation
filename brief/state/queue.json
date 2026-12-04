@@ -8189,7 +8189,7 @@
         "2026-12-04",
         "2026-12-23"
       ],
-      "reviews_done": 1,
+      "reviews_done": 2,
       "retired": false,
       "missed": false,
       "source": "Marginal Revolution"
@@ -8223,7 +8223,7 @@
         "2026-12-04",
         "2026-12-23"
       ],
-      "reviews_done": 1,
+      "reviews_done": 2,
       "retired": false,
       "missed": false,
       "source": "n+1"
@@ -8257,7 +8257,7 @@
         "2026-12-04",
         "2026-12-23"
       ],
-      "reviews_done": 1,
+      "reviews_done": 2,
       "retired": false,
       "missed": false,
       "source": "The Point"
@@ -8274,7 +8274,7 @@
         "2026-12-04",
         "2026-12-23"
       ],
-      "reviews_done": 1,
+      "reviews_done": 2,
       "retired": false,
       "missed": false,
       "source": "arxiv_cs"
@@ -10228,6 +10228,159 @@
         "2026-12-10",
         "2026-12-19",
         "2027-01-07"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Quanta Magazine"
+    },
+    {
+      "id": "c63e75f74de2aec29064fcca0452e7e4df3adf1c",
+      "title": "Why the US May Never Feel Comfortable Pacing",
+      "one_line": "Probes the unexamined 'magic number' behind US-China AI pacing logic.",
+      "ingested_date": "2026-12-04",
+      "review_dates": [
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-11",
+        "2026-12-20",
+        "2027-01-08"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "ChinaTalk"
+    },
+    {
+      "id": "34c11d39082e74ac3553c149a81cd09c7beb6acc",
+      "title": "High-skilled immigration and wages",
+      "one_line": "Methodological demolition of a high-profile immigration-wage paper; reframes a live policy debate.",
+      "ingested_date": "2026-12-04",
+      "review_dates": [
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-11",
+        "2026-12-20",
+        "2027-01-08"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Marginal Revolution"
+    },
+    {
+      "id": "24cd2e11bead40b5cea4bebd92b3b671008e56ab",
+      "title": "The strongest AI bills yet",
+      "one_line": "Three serious frontier AI bills signal a real shift in what's politically viable on regulation.",
+      "ingested_date": "2026-12-04",
+      "review_dates": [
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-11",
+        "2026-12-20",
+        "2027-01-08"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Transformer"
+    },
+    {
+      "id": "d8ffded9a302c3371016898a6f520dc196f61906",
+      "title": "Matthew Salesses on the Universality of Non-Universality",
+      "one_line": "Reframes AI-art debate via philosophical zombies and grief; genuine point of view.",
+      "ingested_date": "2026-12-04",
+      "review_dates": [
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-11",
+        "2026-12-20",
+        "2027-01-08"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Literary Hub"
+    },
+    {
+      "id": "4c35bfe55787226e9becf6ee51e1522ffda89657",
+      "title": "At the Slave Lodge Museum: Rewriting South Africa’s Past",
+      "one_line": "Argues museums can rewrite archival silences into new historical narratives.",
+      "ingested_date": "2026-12-04",
+      "review_dates": [
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-11",
+        "2026-12-20",
+        "2027-01-08"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Public Books"
+    },
+    {
+      "id": "9381283c90909dc61c076ec9d0ad44fa74c85b3d",
+      "title": "Donald Knuth, Near The End",
+      "one_line": "Warm portrait of Knuth aging, but mostly anecdote without a reframing argument.",
+      "ingested_date": "2026-12-04",
+      "review_dates": [
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-11",
+        "2026-12-20",
+        "2027-01-08"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "LessWrong"
+    },
+    {
+      "id": "79d0b76206ae94ce4533f75dc4917dc0921bb255",
+      "title": "Intermediaries, Quality Incentives, and Upgrading along Supply Chains -- by Jie Bai, Lauren F. Bergquist, Ameet Morjaria, Russell Morton, Yulu Tang",
+      "one_line": "Field experiment reframes 'cut the middleman': buyer power vs upgrading trade-off in supply chains.",
+      "ingested_date": "2026-12-04",
+      "review_dates": [
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-11",
+        "2026-12-20",
+        "2027-01-08"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "NBER"
+    },
+    {
+      "id": "a0daaa8b0a63af87b350e6ab9fe644cdd85df8d6",
+      "title": "When I vanished",
+      "one_line": "First-person account of self dissolving during seizure, philosophically reframed.",
+      "ingested_date": "2026-12-04",
+      "review_dates": [
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-11",
+        "2026-12-20",
+        "2027-01-08"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Aeon"
+    },
+    {
+      "id": "e5a5555f2353628c6719a738ffdb7b3652e57b74",
+      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+      "one_line": "Curious biology: how snow insects thrive at subfreezing temps, reframing cold survival.",
+      "ingested_date": "2026-12-04",
+      "review_dates": [
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-11",
+        "2026-12-20",
+        "2027-01-08"
       ],
       "reviews_done": 0,
       "retired": false,
