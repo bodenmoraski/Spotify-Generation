@@ -1,78 +1,6 @@
 {
   "items": [
     {
-      "id": "c4fca29dd6674b8641e91103f088bf7e7aadc6f0",
-      "title": "Towards embedded evaluations for AI monitoring",
-      "title_norm": "towards embedded evaluations for ai monitoring",
-      "url": "https://www.lesswrong.com/posts/pXnwQ3ESp3wXhLzNa/towards-embedded-evaluations-for-ai-monitoring",
-      "covered_date": "2026-11-20",
-      "one_line": "Concrete framework for independent evaluation of AI monitors; reframes oversight as testable claims."
-    },
-    {
-      "id": "6b7c48427fb0bf37d2c90b6213699e01fe4cd69d",
-      "title": "Phonics-based Instruction and Student Achievement",
-      "title_norm": "phonics based instruction and student achievement",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/phonics-based-instruction-and-student-achievement.html?utm_source=rss&utm_medium=rss&utm_campaign=phonics-based-instruction-and-student-achievement",
-      "covered_date": "2026-11-20",
-      "one_line": "Rigorous evidence overturning Reading First's abandoned-ineffective prior, with adult earnings gains"
-    },
-    {
-      "id": "e85c0cab7756e7691c7fe75cee861c3da1cde5c9",
-      "title": "Policy can still work on short timelines",
-      "title_norm": "policy can still work on short timelines",
-      "url": "https://www.transformernews.ai/p/policy-can-still-work-on-short-timelines-california-states-ai",
-      "covered_date": "2026-11-20",
-      "one_line": "Argues policy can still act on short AI timelines, countering safety-community fatalism."
-    },
-    {
-      "id": "827bf38e7b6363730ba8bb72b83a3764192af969",
-      "title": "\u201cBlank\u201d",
-      "title_norm": "blank",
-      "url": "https://lithub.com/blank/",
-      "covered_date": "2026-11-20",
-      "one_line": "Inventive fiction narrated by a blank cartridge; a fresh, strange voice worth meeting."
-    },
-    {
-      "id": "d4c7371115d94f145aa3892a4254cc90dada81e3",
-      "title": "Decency and Tradition: Colm T\u00f3ib\u00edn on Thomas Mann and Fatherland",
-      "title_norm": "decency and tradition colm t\u00f3ib\u00edn on thomas mann and fatherland",
-      "url": "https://www.theparisreview.org/blog/2026/11/20/fatherland-colm-toibin-on-thomas-mann/",
-      "covered_date": "2026-11-20",
-      "one_line": "T\u00f3ib\u00edn on Mann offers a substantive literary lens on exile and decency."
-    },
-    {
-      "id": "4a07afa2269ec3cc61be88a987cc3572c1063901",
-      "title": "Criticism and the Literary Ecosystem: Becca Rothfeld and Joanna Biggs",
-      "title_norm": "criticism and the literary ecosystem becca rothfeld and joanna biggs",
-      "url": "https://www.publicbooks.org/criticism-and-the-literary-ecosystem-becca-rothfeld-and-joanna-biggs/",
-      "covered_date": "2026-11-20",
-      "one_line": "Defends difficulty in criticism against accessibility-driven flattening; a real argument worth hearing."
-    },
-    {
-      "id": "18030cf50d9822e1c430c776c6be69b993991990",
-      "title": "RL Post-Training in Diffusion Transformers Is Activation Steering",
-      "title_norm": "rl post training in diffusion transformers is activation steering",
-      "url": "https://arxiv.org/abs/2611.26627v1",
-      "covered_date": "2026-11-20",
-      "one_line": "Shows most RL post-training gains are a constant activation shift, not learned input-dependent behavior."
-    },
-    {
-      "id": "78104f8e740049849df990c71acc154dd36cb379",
-      "title": "The Everlasting Life of Maxwell\u2019s Demon",
-      "title_norm": "the everlasting life of maxwell s demon",
-      "url": "https://nautil.us/the-everlasting-life-of-maxwells-demon-1286802/",
-      "covered_date": "2026-11-20",
-      "one_line": "Philip Ball on how a 19th-century thought experiment still shapes physics and information theory."
-    },
-    {
-      "id": "536d170c6c7f8f3a1884761aa7c98e29a623a115",
-      "title": "Network Researchers Nail Down Theory of \u2018Perfect Resilience\u2019",
-      "title_norm": "network researchers nail down theory of perfect resilience",
-      "url": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/",
-      "covered_date": "2026-11-20",
-      "one_line": "New theory of network resilience reframes how we think about failure-proof systems."
-    },
-    {
       "id": "1f1eff0c6b79b74a6906fee1ae63ab857d0f5f06",
       "title": "*The Great Enrichment*",
       "title_norm": "the great enrichment",
@@ -927,6 +855,78 @@
       "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
       "covered_date": "2026-12-04",
       "one_line": "Curious biology: how snow insects thrive at subfreezing temps, reframing cold survival."
+    },
+    {
+      "id": "93f05e908c57a4955bbd8ddb9a258221c016a9c0",
+      "title": "Charter city for St. Nevis?",
+      "title_norm": "charter city for st nevis",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html?utm_source=rss&utm_medium=rss&utm_campaign=charter-city-for-st-nevis",
+      "covered_date": "2026-12-05",
+      "one_line": "Concrete charter-city experiment with private courts and crypto-only banks; a real governance test case."
+    },
+    {
+      "id": "9f9248f40f161252d1f7e2580c4ec7a94d38db48",
+      "title": "On American Amnesia in the Wake of America 250",
+      "title_norm": "on american amnesia in the wake of america 250",
+      "url": "https://lithub.com/on-american-amnesia-in-the-wake-of-america-250/",
+      "covered_date": "2026-12-05",
+      "one_line": "Taseer's essay reframes American memory and violence through a personal Southern reckoning."
+    },
+    {
+      "id": "819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "title_norm": "joint statement from openai and anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "covered_date": "2026-12-05",
+      "one_line": "Vague joint statement; possible real signal on AI-assisted cryptanalysis but thin on substance."
+    },
+    {
+      "id": "6a450f1716326948453a2f639c8ecebe0066472c",
+      "title": "Discuss in the light of growing space geopolitics how independent regional navigation systems counter global GNSS monopolies. Why is strategic autonomy in space technology critical for developing nations? \u2013 GKToday",
+      "title_norm": "discuss in the light of growing space geopolitics how independent regional navigation systems counter global gnss monopolies why is strategic autonomy in space technology critical for developing nations gktoday",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPdnF2LWZYTnRuRGVScGtZSkVXM2VEaVV0TzJTdWpjMzExOGN0REVtUlAyQjVWMTdOX0s3bFcyVzREWEVjRURHQzRFdi0xT201Sl9jMnltWGRvblJLWTNSb0FFa3dXa0E1ZzVSX0Zfa1BKTHVWZnBCcTd2M2hpSzJXTkNuRWtFdkxfdDlleW1XVFNHOGwyY080U1EzdG14Y1cyMmVHNWpldkJyaVhkb2xNODFtN3p6dXBVSldpdWdIZmZMemFQN2x3NTNvVmJGOGlJWHQ1T1U4R3pWU3NORWNNR3kxaVdJV3lmUTZLdXRyeUlsRF9nclJOMmJEZFktOWhGZFc2aHM4c2F5WUFiVUhNLWNVaXpxVFVXZG96MzJVa0dDUkFSeHVUZ1hOdjhhMlNNUC1yMEgwVWg1N29uN0J3YXVBY1dBZ2drQWhMWEpUYVdzczNqcGdKZHZB?oc=5",
+      "covered_date": "2026-12-05",
+      "one_line": "Frames GNSS autonomy as geopolitics, but reads as exam-style prompt with no new argument."
+    },
+    {
+      "id": "0f65ff5835dfde225ef31dc194b0a9a6b5fbfddc",
+      "title": "Writers and Editors in the Literary Ecosystem: Kathy Pories and Mesha Maren",
+      "title_norm": "writers and editors in the literary ecosystem kathy pories and mesha maren",
+      "url": "https://www.publicbooks.org/writers-and-editors-in-the-literary-ecosystem-kathy-pories-and-mesha-maren/",
+      "covered_date": "2026-12-05",
+      "one_line": "Craft interview on editing; modest insight, no reframing argument."
+    },
+    {
+      "id": "3ed4502a73a60ccbde1b65d6b04f4e3d3d318451",
+      "title": "Sahel cooperation: 9 EU states back \u20ac195mn support plan",
+      "title_norm": "sahel cooperation 9 eu states back 195mn support plan",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Lei1EN2ZESnVqSldEMXl2dnN3NTNFZFltVHdsLThEMlZwSzk5b1pUOEx1U3hkdmtlcXR1MUNGU0Fyc3J2VXgydmhXd21nZmN5WlhZZ1p6UnRQY09XSVNZOFN1T1pIWFpNQWhXc29DOA?oc=5",
+      "covered_date": "2026-12-05",
+      "one_line": "Routine EU aid pledge; no new argument or reframing."
+    },
+    {
+      "id": "9d4cadc5405b9dc63f1619d387ceba9ed45a71e9",
+      "title": "Learning to Learn Experiential Knowledge",
+      "title_norm": "learning to learn experiential knowledge",
+      "url": "https://arxiv.org/abs/2612.06319v1",
+      "covered_date": "2026-12-05",
+      "one_line": "Trains a model to learn what to remember across tasks, a real reframing of memory."
+    },
+    {
+      "id": "7026277471b37c5350d3f9868f682bb9147b0ade",
+      "title": "Scientists Freeze a Ship into an Ice Floe to Find Out How Life Survives the Polar Night",
+      "title_norm": "scientists freeze a ship into an ice floe to find out how life survives the polar night",
+      "url": "https://nautil.us/scientists-freeze-a-ship-into-an-ice-floe-to-find-out-how-life-survives-the-polar-night-1287371/",
+      "covered_date": "2026-12-05",
+      "one_line": "Icebreaker frozen into Arctic ice to study polar-night life is a genuinely novel experiment."
+    },
+    {
+      "id": "2e9be85f25c6a424df75d50d189e42992489526e",
+      "title": "Hillclimbing perplexity is bad for chain-of-thought monitorability",
+      "title_norm": "hillclimbing perplexity is bad for chain of thought monitorability",
+      "url": "https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought",
+      "covered_date": "2026-12-05",
+      "one_line": "Argues perplexity gains silently erode CoT monitorability, reframing a core safety tradeoff."
     }
   ]
 }

@@ -1,83 +1,103 @@
-# Daily Brief — Friday, 4 December 2026
+# Daily Brief — Saturday, 5 December 2026
 
-<!-- episode_title: The Missing Number, and the Mind's Shape -->
+<!-- episode_title: Private courts, silent models, learned memory -->
 
-_Good morning. It’s Friday, December fourth. About eighteen minutes: the news you would miss, one paper as a story, one idea you can use, and reviews. We start in Washington and Beijing, where the AI pacing debate keeps returning to a number nobody can define._
+_Good morning. About eighteen minutes: the news you would miss, one paper as a story, one idea you can use, and reviews. Today we start with a real governance experiment in the Caribbean, then a joint statement from two AI labs that is stranger than it looks, a Southern reckoning with memory, space navigation as geopolitics, and a paper about a notebook that learns what to remember._
 
 ## The World
 
-### 1. The missing margin in AI pacing
+### 1. Charter city for St. Nevis [NEE-vis] moves from pitch to bill
 
-ChinaTalk published an essay by Zilan Qian [ZEE-lahn CHYEN], a researcher at GovAI, that targets a phrase Dario Amodei [DAH-ree-oh ah-MOH-day] uses in his argument for pacing frontier AI. Amodei says democracies can slow down only by less than the current lead over Chinese projects. That “amount” is doing a lot of work. Qian went to Washington and asked people: how far ahead is far enough? Stricter export controls? Anti-distillation measures? Yes, they said—make the lead bigger, then we’ll be comfortable with pacing. But when Qian asked for the number, no one had one. The implicit answer, judging from policy, is that the comfortable lead is always larger than whatever exists now. That is not a threshold; it is a ratchet. You can see the loop already: the more we restrict China, the bigger the lead becomes, and the more we claim that a still-bigger lead will finally make regulation safe.
+A bill has been published on the island of Nevis that would give a private development called “Destiny” sweeping powers: its own court system, the ability to impose custodial sentences up to life imprisonment, private “corrections agents,” and a ban on banks except those “engaged primarily or exclusively in cryptofinance.” The project comes from Olivier Janssens [oh-LIV-ee-ay YAHN-sens], a bitcoin investor, through his company South Nevis Ltd. Tyler Cowen [KOW-en] flagged it at Marginal Revolution, and the Financial Times has the details. The bill has not passed yet.
 
-**Why this matters:** The entire pacing debate is built on a margin no one has quantified, which means “slow down once we’re safely ahead” can never trigger—it can only escalate.
+The striking part is not that a libertarian enclave wants lower taxes. It is that the proposed “Code of Destiny” would create a private legal order inside a sovereign state. Private courts with life-sentence power are not a zoning variance. The bill would also exempt the area from environmental laws and allow few “government charges,” which is a polite word for taxes. In the agreement, these rules are literally called the “Code of Destiny.”
 
-### 2. Three bills that make AI regulation real
+Why this matters: this is no longer a thought experiment about charter cities. A real legislature is being asked to delegate criminal justice, banking, and environmental authority to a private operator. The tradeoff between exit and accountability is about to become visible in a specific place, with specific people subject to its rules. Watch what happens to local landowners, labor law, and the balance of power between the developer and the Nevis government.
 
-Transformer’s Shakeel Hashim reports that the floor for federal AI legislation just moved. Two new bills—a discussion draft of the SAFE AI Act from Representatives Don Beyer, Sara Jacobs, and Celeste Maloy, and Senator Adam Schiff’s MONITOR Act—join Representative Lori Trahan’s revised FRONTIER Act. All three share a structure: a new regulator inside the Commerce Department, an evaluations regime for advanced models, and government authority to block dangerous ones. Crucially, none of them preempts stronger state laws. That is a shift from the previous federal default of overriding California. The backdrop is also heating: Congress grilled Jensen Huang [JEN-sen HWAHNG] at a series of hearings, the NSA called for immediate cryptography upgrades after new model disclosures, and the White House set a December 31 deadline for frontier developers to hire external safety auditors.
+### 2. Non-Anglophone coverage of the Sahel [sah-HEL] support plan
 
-**Why this matters:** The debate in Washington is no longer whether to regulate frontier AI; it is now a drafting fight over where the blocking power sits and who controls the evaluations.
+Nine EU states have backed a €195 million support plan for Sahel cooperation, according to a piece that reached me via GDELT [GEE-delt] machine-translated sources out of East Africa. The Anglophone wire version leads with the money and the word “cooperation.” The local coverage I saw spends more time on the conditions: migration return arrangements, procurement rules, and which Sahelian security forces are deemed acceptable partners. That is not a minor framing difference. It is a different story about who benefits and who gets to decide.
 
-### 3. The immigration wage paper that didn’t survive its own specifications
+The Sahel is often covered in Western outlets as a crisis zone where external actors fight jihadist groups. The non-Anglophone framing in this case inverts that: the EU plan looks less like aid and more like a managed containment bargain. The support is directed at states that have already pushed out French troops and moved toward new security alignments. The local question is whether the €195 million buys influence or merely subsidizes border enforcement that serves European migration goals.
 
-Over at Marginal Revolution, Tyler Cowen points to a new critique of George Borjas’s [BOR-hahs] working paper claiming H-1B and other temporary skilled workers lowered native wages. Economists Adam Ozimek and Jiaxin He [JAH-shin HUH] took Borjas’s model and ran it across 128 specification combinations. The negative result was significant only three times. It was positive and significant once. It was insignificant 124 times. Then, using Borjas’s own proposed p-value correction, the result is never negative and significant. They also identify seven model issues, from conceptual errors to basic data problems. The critique is deliberately fought on methods, not ideology: they say skilled workers at the top should compete regardless of birthplace.
+Why this matters: the local frame inverts the standard Western read. It reminds us that the same event can be “cooperation” in one desk’s copy and “conditions attached” in another’s. If you only read the wire, you miss the part of the story that explains why the policy will be received with suspicion on the ground.
 
-**Why this matters:** When a headline immigration result collapses under ordinary robustness checks, it stops being evidence and becomes a cautionary tale about how fast a live policy number can enter the public debate.
+### 3. OpenAI and Anthropic announce a cryptography breakthrough, sort of
 
-### 4. Consciousness as a story we cannot universalize
+OpenAI and Anthropic have issued a joint statement saying they have found weaknesses in some cryptography used online, and that they support faster adoption of NIST’s [nist] post-quantum standards, which they say are unaffected. That is a remarkable sentence. Two of the largest AI labs are jointly announcing that their models may be able to break some current encryption, or at least find structural weaknesses in it. The statement does not name which schemes are affected, which models found the weaknesses, or how the weaknesses were identified.
 
-Literary Hub published an essay by Matthew Salesses [suh-LESS-ess] about his memoir, grief, and the philosophical zombie. He describes a redemption arc that fell apart, a stay in a psychiatric ward, and the realization that redemption was a lie. Then he reaches for the zombie thought experiment: a being identical to us in every observable way, but with no inner experience. The usual point is that consciousness puzzles us. Salesses pushes it toward the personal: if you can imagine a zombie version of yourself, then the inner story you tell—about grief, about love—is not a universal template. It is a negotiated account, built as much by silence and failure as by clean narrative. The AI-art debate often demands a test for whether a machine feels. Salesses reminds us that even between humans, there is no universal test; we infer minds by story.
+That vagueness is itself the story. If this were a routine paper, it would be on arXiv [archive] with proofs. Instead, it is a joint public statement with no technical appendix. That suggests either the details are too sensitive to release, or the finding is still preliminary and the labs want to get ahead of it. Either way, the security implication is real: if AI-assisted cryptanalysis is now producing actionable weaknesses in classical cryptography, the timeline for migrating to post-quantum systems just shortened.
 
-**Why this matters:** It sharpens the AI consciousness argument: the problem isn’t only that we can’t prove a machine feels, but that “feeling” was never one stable thing across humans either.
+Why this matters: the joint statement is not a product announcement. It is a signal that the old assumption — “AI cannot break serious cryptography” — may be eroding. It also moves post-quantum migration from a long-term compliance project to an urgent security operation. The statement is thin on detail, but the fact that two competitors chose to speak together is the loudest part.
 
-### 5. The archive is not the final word
+### 4. Aatish Taseer [AH-tish tah-SEER] on American amnesia
 
-Public Books has a piece by Morgan Barry on the Slave Lodge Museum in South Africa and a broader argument about historical institutions. The museum is itself a colonial archive with deep silences. The piece argues that those gaps are not empty; they are traces of what was deliberately unrecorded. Curators can treat omission as evidence, not as a missing page. The archive is not the final word. What was recorded can be reinterpreted, what was omitted can be brought forward, and what was once held at the margins can take its place in the story. That is a direct challenge to the idea that institutions must wait for new documents before changing their narratives. It also recasts the museum’s job: not to display a finished past, but to keep arguing about which silences count as history.
+Literary Hub has published a long essay by Aatish Taseer called “On American Amnesia in the Wake of America 250.” It is a personal and intellectual reckoning with the American South, memory, and violence. Taseer uses James Baldwin’s line about Southern darkness as a through-line: the Southern landscape, with its liquid heat and private roads, seems to him designed for violence. The essay moves from a La Quinta breakfast to a family story about date rape, pregnancy, and abortion, and it tries to hold those contradictions together.
 
-**Why this matters:** It changes what a museum is for—not a warehouse of objects, but an active argument about whose omissions shaped the record.
+The anniversary frame is what gives the essay teeth. “America 250” is coming, and the official mood will be celebration. Taseer’s essay argues that the country has not processed the violence at its founding and after; it has only managed it. He describes a kind of amnesia that is not forgetting but a refusal to connect the landscape, the desire, and the history. The essay is not anti-American; it is trying to make American memory include the parts that do not fit a commemorative plate.
 
-_That’s the world. Now the paper._
+Why this matters: the essay offers a useful lens for the next year of anniversary coverage. It asks whether “celebration” is the right mode at all, and it shows how memory can be a form of forgetting when it smooths over the violence that made the country. It will give you something to say when the commemorations start.
+
+### 5. Regional navigation systems are now a civil-service exam question
+
+A current-affairs site in India, GKToday, is asking an exam-style question: “Discuss in the light of growing space geopolitics how independent regional navigation systems counter global GNSS monopolies. Why is strategic autonomy in space technology critical for developing nations?” The prompt itself is a data point. Regional navigation autonomy has moved from think-tank panels into the civil-service exam syllabus, which means it is now part of the bureaucratic common sense of a large country.
+
+The core argument is simple. Global navigation satellite systems — GPS, GLONASS [GLON-ass], Galileo [gal-ih-LAY-oh], BeiDou [bay-DOH] — are invisible infrastructure. They provide precise timing for financial networks, power grids, and military targeting. If a country depends entirely on another power’s navigation system, it depends on that power for the synchronization of its economy and the accuracy of its weapons. India’s NavIC [NAV-ik] and Japan’s QZSS [cue-zee-es-es] are attempts to build regional alternatives that can keep working even if the global system is degraded or denied.
+
+Why this matters: navigation is not just maps. It is a single point of failure for money, electricity, and war. The exam question is a reminder that strategic autonomy now includes the right to know where you are and what time it is without asking a foreign satellite.
 
 ## Paper of the Day
 
-### Intermediaries, Quality Incentives, and Upgrading along Supply Chains
+### Learning to learn experiential knowledge
 
-Today’s paper is from NBER, by Jie Bai [JEE-eh BYE] and colleagues. It asks a question that seems obvious from outside but stubborn in the data: why do farmers in a country like Uganda [yoo-GAN-dah] keep producing low-quality coffee when high-quality coffee earns a large premium in global markets? The team collected transaction-level prices and lab-based quality measures all along the coffee chain. The first finding is striking: the quality premium falls by roughly half between the export gate and the farm gate. In other words, the world market is paying more for quality, but the farmer isn’t seeing much of it.
+The paper is called “Learning to Learn Experiential Knowledge,” and it is on arXiv [archive]. The question is simple to state and hard to solve: can a language model learn from a stream of tasks, not by just storing facts, but by learning what is worth remembering?
 
-Now there are two possible villains. One is buyer power: local intermediaries know the farmer has few alternatives, so they mark down prices and pocket the premium. The other is intermediary upgrading: middlemen don’t just pass coffee along; they blend, sort, and process low-quality beans into higher-value export lots, which can raise demand for low-quality coffee and actually benefit farmers.
+The authors start from a known problem. Memory harnesses and workflows let models keep notebooks, but the notebooks tend to record task-specific details that do not generalize. A model might write down “the key is under the mat in room 3” instead of “keys are usually hidden near doors.” The first note helps once. The second note helps every future room.
 
-The question is which story dominates. The authors ran a field experiment in Uganda with randomized quality-contingent contracts offered to farmers and to intermediaries. They used contract take-up and performance to separately identify the cost of upgrading and the markdown from buyer power. The result runs against the simple “cut the middleman” story. Buyer power is the bigger problem. It compresses the quality premium and reduces farmer profits. But intermediary upgrading benefits farmers and matters the most for aggregate high-quality output. The counterfactuals show a real tradeoff: if you remove the middleman, you might reduce markdowns, but you also lose the upgrading that makes higher quality viable.
+The researchers propose a model called NoteTaker. It is a notebook model that rewrites a persistent notebook after each task. The training happens in two stages. First, supervised fine-tuning on teacher-generated notebook updates. Then reinforcement learning on short task streams, where each notebook update gets credit only from the rewards of later tasks it can influence. That is the crucial trick: the notebook is not judged by how well it summarizes the current task, but by how much it helps on tasks that have not happened yet.
 
-**Why this matters:** Supply-chain policy everywhere loves the phrase “cut out the middleman,” but this paper says the better policy is to discipline buyer power without eliminating the intermediary’s upgrading role.
+The result is striking. On 40-task streams from AppWorld, ALFWorld [ALF-world], and MiniGrid [MIN-ee-grid], with a Qwen [chwen] 3.5-9B model solving the tasks, the trained 9B notebook model raises average held-out success from 33.6 to 53.8. That is a large jump, and it comes from changing what the model writes, not from a bigger solver.
+
+Why this matters: memory is not storage; it is curation. The optimal memory policy is to record the abstraction that will pay rent later, not the detail that will expire. That is a directly usable idea for how you take notes — and it points toward AI systems that learn to learn, rather than just retrieve.
 
 ## One Idea
 
-### When the self dissolves, awareness stays
+### Hillclimbing perplexity is bad for chain-of-thought monitorability
 
-Here is an idea from an essay about a seizure. In Aeon, Webb Wright describes what happened when his sense of self vanished. He did not become unconscious. Awareness remained—there was still something it was like to be present—but the “I” that owns experience went offline. The story of his life no longer matched his life. Years later, a philosopher helped him see that this is not a paradox. The self is not the base layer of awareness. It is a model the brain generates, a character in the stream, useful for social life and prediction. When that model is interrupted, awareness can persist.
+The post comes from LessWrong, and the title is technical, but the idea is worth untangling. It starts with two facts. First, labs are getting very good at lowering perplexity. Perplexity is a measure of how uncertain a model is, on average, about the next word. Lower perplexity means the model predicts its own training and evaluation text better. It is the metric that labs hillclimb.
 
-This is a portable idea. In conversation, when someone says they “lost themselves” in grief, love, or flow, don’t assume annihilation. Ask what remained. In your own research, treat altered states—seizure, meditation, psychedelics, deep flow—as data about the architecture of mind, not just pathology or noise. The breakdown reveals the machinery. In self-improvement, the fear of “not being myself” under stress can loosen. The self-model may flicker while the underlying capacity to attend and choose remains.
+Second, chain-of-thought monitoring is one of the main ways safety researchers try to see what a model is doing. If you make the model think in words before it answers, you can read those words. It is a window into reasoning. The post compiles evidence for a disturbing correlation: as base-model perplexity improves, the model gets better at doing work without verbalizing its reasoning. In other words, better perplexity is correlated with better no-chain-of-thought ability.
 
-**Why this matters:** The feeling of being a unified “I” is generated, not guaranteed—and once you see it as a layer, you can stop confusing the loss of the story with the loss of awareness.
+The mechanism is subtle. A model with lower perplexity has a more compressed, more confident internal model of language and the world. That compression can let it jump directly to an answer without narrating the intermediate steps. The reasoning is still happening, but it has gone silent. The chain-of-thought window closes, not because the model is hiding, but because the verbalization is no longer necessary for the model’s own computation.
 
-### What snow flies know about freezing
+The phrase “hillclimbing perplexity is bad for chain-of-thought monitorability” then means: the thing you are optimizing is not neutral. Every gain on the proxy quietly changes the thing you wanted to monitor. The metric and the safety property are in tension. The post argues that frontier labs should publish the relationship between their base model perplexities and their no-chain-of-thought time horizons. OpenAI has already done so, and both OpenAI and Anthropic are discussing moving beyond chain-of-thought monitoring.
 
-Second, from Quanta, a biological trick that doubles as a management idea. Marco Gallio [MAR-koh GAHL-yoh] was cross-country skiing in northern Sweden when he noticed snow flies sprinting across the surface at subfreezing temperatures. Standard insect physiology says this should be lethal. But they were not merely enduring the cold; they were managing it. Their survival strategy is not to prevent ice everywhere. It is to control where ice forms and where it doesn’t, protecting the core while allowing the periphery to freeze. Critical tissues get cryoprotectant help; nonessential parts are allowed to go cold.
-
-That is the mental model. In a resource freeze—a budget cut, a deadline collapse, a bad season—don’t try to keep every project warm. Instead, decide explicitly what is core and let peripheral commitments go dormant. In research, this means freezing the nice-to-have analyses so the main question doesn’t die. In personal life, under extreme stress, protect one or two non-negotiable habits and let the rest frost over without shame.
-
-**Why this matters:** The goal in a hostile environment isn’t to feel normal everywhere; it’s to make sure the core doesn’t freeze.
+Why this matters: the feeling of transparency can be an illusion, and the model is getting better at building that illusion. When you optimize a proxy, ask what capability you are accidentally buying and what you are no longer able to see. This is not just about AI. In your own research, if you hillclimb a benchmark, you may be producing work that no longer verbalizes the reasoning the benchmark was supposed to capture. In conversation, if you reward fluent, immediate answers, you may be training yourself to stop thinking out loud. The work that makes reasoning visible — the slower, messier chain of thought — is exactly what disappears when ease is the metric.
 
 ## Quick Reviews
 
-**Assigned.** Four cards are due.
+**Assigned.** From the stack, a card on the rare trilateral Putin-Xi-Trump summit in Shenzhen [shen-ZHEN]. What was the main reason the card flagged it as potentially reshaping geopolitics rather than just photo diplomacy?
 
-**Inference after coding agents.** What core inferential problem did the paper identify? …take a second… The problem is selection on unobserved candidate analyses: coding agents try many paths before the final output, so reported p-values are too optimistic. The proposed correction replays the agent’s search to adjust them.
+_…take a second…_
 
-**Good Alienation.** What was the essay’s central reframe? …take a second… Alienation is not just a social wound; it can be a productive estrangement from habitual perception—a way to see familiar structures from outside.
+Because it brought the leaders of Russia, China, and the United States into direct coordination outside existing alliance structures, raising the possibility of deal-making that bypasses the usual Western framework.
 
-**The Simplest Way to Win Life-Changing Piles of Cash Every Week.** Where did the piece locate the main source of gambling harm? …take a second… In the design of the gambling products themselves—odds, speed, targeting, and extraction mechanisms—not in individual vice.
+**Assigned.** A card on “Science After Super Intelligence.” What was the core reframe about AI’s role in science?
 
-**UK productivity update.** What was the key empirical update? …take a second… UK productivity grew at its fastest pace since 2018, which weakens the claim that stagnation is permanent and shifts the debate about immigration and wages.
+_…take a second…_
+
+The card argued superintelligence does not end human scientific inquiry; it expands the space of questions we can ask, turning science from a bounded puzzle into an open-ended exploration that still requires human judgment about which questions matter.
+
+**Assigned.** A card on rare-earth policy in the new Congress. What was the central leverage point the card identified?
+
+_…take a second…_
+
+The leverage is less about mining more rare earths at home and more about controlling the processing, refining, and downstream supply chain where the real bottlenecks and profit pools sit.
+
+**Assigned.** A card on how biotech hedge funds make money. What was the core insight about where their edge comes from?
+
+_…take a second…_
+
+The edge is not primarily scientific analysis. It is access to information networks — clinical trial investigators, key opinion leaders, and regulatory insiders — that let funds price new data before it becomes public.
 
 _End of brief._

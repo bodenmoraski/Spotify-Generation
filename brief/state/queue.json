@@ -8393,7 +8393,7 @@
         "2026-12-05",
         "2026-12-24"
       ],
-      "reviews_done": 1,
+      "reviews_done": 2,
       "retired": false,
       "missed": false,
       "source": "gnews_world_br"
@@ -8410,7 +8410,7 @@
         "2026-12-05",
         "2026-12-24"
       ],
-      "reviews_done": 1,
+      "reviews_done": 2,
       "retired": false,
       "missed": false,
       "source": "ChinaTalk"
@@ -8444,7 +8444,7 @@
         "2026-12-05",
         "2026-12-24"
       ],
-      "reviews_done": 1,
+      "reviews_done": 2,
       "retired": false,
       "missed": false,
       "source": "Nautilus"
@@ -8461,7 +8461,7 @@
         "2026-12-05",
         "2026-12-24"
       ],
-      "reviews_done": 1,
+      "reviews_done": 2,
       "retired": false,
       "missed": false,
       "source": "Works in Progress"
@@ -10386,6 +10386,159 @@
       "retired": false,
       "missed": false,
       "source": "Quanta Magazine"
+    },
+    {
+      "id": "93f05e908c57a4955bbd8ddb9a258221c016a9c0",
+      "title": "Charter city for St. Nevis?",
+      "one_line": "Concrete charter-city experiment with private courts and crypto-only banks; a real governance test case.",
+      "ingested_date": "2026-12-05",
+      "review_dates": [
+        "2026-12-06",
+        "2026-12-08",
+        "2026-12-12",
+        "2026-12-21",
+        "2027-01-09"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Marginal Revolution"
+    },
+    {
+      "id": "9f9248f40f161252d1f7e2580c4ec7a94d38db48",
+      "title": "On American Amnesia in the Wake of America 250",
+      "one_line": "Taseer's essay reframes American memory and violence through a personal Southern reckoning.",
+      "ingested_date": "2026-12-05",
+      "review_dates": [
+        "2026-12-06",
+        "2026-12-08",
+        "2026-12-12",
+        "2026-12-21",
+        "2027-01-09"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Literary Hub"
+    },
+    {
+      "id": "819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "one_line": "Vague joint statement; possible real signal on AI-assisted cryptanalysis but thin on substance.",
+      "ingested_date": "2026-12-05",
+      "review_dates": [
+        "2026-12-06",
+        "2026-12-08",
+        "2026-12-12",
+        "2026-12-21",
+        "2027-01-09"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "OpenAI"
+    },
+    {
+      "id": "6a450f1716326948453a2f639c8ecebe0066472c",
+      "title": "Discuss in the light of growing space geopolitics how independent regional navigation systems counter global GNSS monopolies. Why is strategic autonomy in space technology critical for developing nations? – GKToday",
+      "one_line": "Frames GNSS autonomy as geopolitics, but reads as exam-style prompt with no new argument.",
+      "ingested_date": "2026-12-05",
+      "review_dates": [
+        "2026-12-06",
+        "2026-12-08",
+        "2026-12-12",
+        "2026-12-21",
+        "2027-01-09"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_in"
+    },
+    {
+      "id": "0f65ff5835dfde225ef31dc194b0a9a6b5fbfddc",
+      "title": "Writers and Editors in the Literary Ecosystem: Kathy Pories and Mesha Maren",
+      "one_line": "Craft interview on editing; modest insight, no reframing argument.",
+      "ingested_date": "2026-12-05",
+      "review_dates": [
+        "2026-12-06",
+        "2026-12-08",
+        "2026-12-12",
+        "2026-12-21",
+        "2027-01-09"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Public Books"
+    },
+    {
+      "id": "3ed4502a73a60ccbde1b65d6b04f4e3d3d318451",
+      "title": "Sahel cooperation: 9 EU states back €195mn support plan",
+      "one_line": "Routine EU aid pledge; no new argument or reframing.",
+      "ingested_date": "2026-12-05",
+      "review_dates": [
+        "2026-12-06",
+        "2026-12-08",
+        "2026-12-12",
+        "2026-12-21",
+        "2027-01-09"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_ke"
+    },
+    {
+      "id": "9d4cadc5405b9dc63f1619d387ceba9ed45a71e9",
+      "title": "Learning to Learn Experiential Knowledge",
+      "one_line": "Trains a model to learn what to remember across tasks, a real reframing of memory.",
+      "ingested_date": "2026-12-05",
+      "review_dates": [
+        "2026-12-06",
+        "2026-12-08",
+        "2026-12-12",
+        "2026-12-21",
+        "2027-01-09"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "arxiv_cs"
+    },
+    {
+      "id": "7026277471b37c5350d3f9868f682bb9147b0ade",
+      "title": "Scientists Freeze a Ship into an Ice Floe to Find Out How Life Survives the Polar Night",
+      "one_line": "Icebreaker frozen into Arctic ice to study polar-night life is a genuinely novel experiment.",
+      "ingested_date": "2026-12-05",
+      "review_dates": [
+        "2026-12-06",
+        "2026-12-08",
+        "2026-12-12",
+        "2026-12-21",
+        "2027-01-09"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Nautilus"
+    },
+    {
+      "id": "2e9be85f25c6a424df75d50d189e42992489526e",
+      "title": "Hillclimbing perplexity is bad for chain-of-thought monitorability",
+      "one_line": "Argues perplexity gains silently erode CoT monitorability, reframing a core safety tradeoff.",
+      "ingested_date": "2026-12-05",
+      "review_dates": [
+        "2026-12-06",
+        "2026-12-08",
+        "2026-12-12",
+        "2026-12-21",
+        "2027-01-09"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "LessWrong"
     }
   ]
 }
