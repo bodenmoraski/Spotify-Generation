@@ -8495,7 +8495,7 @@
         "2026-12-06",
         "2026-12-25"
       ],
-      "reviews_done": 1,
+      "reviews_done": 2,
       "retired": false,
       "missed": false,
       "source": "Marginal Revolution"
@@ -8563,7 +8563,7 @@
         "2026-12-06",
         "2026-12-25"
       ],
-      "reviews_done": 1,
+      "reviews_done": 2,
       "retired": false,
       "missed": false,
       "source": "Public Books"
@@ -8580,7 +8580,7 @@
         "2026-12-06",
         "2026-12-25"
       ],
-      "reviews_done": 1,
+      "reviews_done": 2,
       "retired": false,
       "missed": false,
       "source": "arxiv_cs"
@@ -8614,7 +8614,7 @@
         "2026-12-06",
         "2026-12-25"
       ],
-      "reviews_done": 1,
+      "reviews_done": 2,
       "retired": false,
       "missed": false,
       "source": "Quanta Magazine"
@@ -10539,6 +10539,159 @@
       "retired": false,
       "missed": false,
       "source": "LessWrong"
+    },
+    {
+      "id": "280f7bc031082adfe29ddd86c7f80e90fe0bec3d",
+      "title": "Incentives matter, installment #1637",
+      "one_line": "Large-scale evidence judges rule favorably when holding stock in a party; incentives reframed.",
+      "ingested_date": "2026-12-06",
+      "review_dates": [
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-13",
+        "2026-12-22",
+        "2027-01-10"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Marginal Revolution"
+    },
+    {
+      "id": "895d339b8cd4164690213514a899be4878631137",
+      "title": "傳獄方預演黎智英身亡處置 英國會議員致函李家超要求探視 | 國際 | 三立新聞網 SETN . COM",
+      "one_line": "Jailed publisher's health and UK lawmaker appeal; notable rights story, limited reframing.",
+      "ingested_date": "2026-12-06",
+      "review_dates": [
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-13",
+        "2026-12-22",
+        "2027-01-10"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gdelt_geopolitics"
+    },
+    {
+      "id": "300202cb01f8a2d3b2a13d9bd74b03b1da39dece",
+      "title": "Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA",
+      "one_line": "Geopolitical analysis of China-LatAm influence; relevant but generic framing, no novel argument.",
+      "ingested_date": "2026-12-06",
+      "review_dates": [
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-13",
+        "2026-12-22",
+        "2027-01-10"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_br"
+    },
+    {
+      "id": "0c016d44a89b166176ace06728aec4cdb5a65dbe",
+      "title": "Putin could turn to diplomacy if Russia's winter offensive fails, CIA director says",
+      "one_line": "Speculative official commentary, no new argument or reframing.",
+      "ingested_date": "2026-12-06",
+      "review_dates": [
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-13",
+        "2026-12-22",
+        "2027-01-10"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_in"
+    },
+    {
+      "id": "c99dfb7257d354b87eb4782f517455b93cbaf7a9",
+      "title": "Ukraine Is Trying to Counter Russia’s Influence in Africa",
+      "one_line": "Geopolitical development with little new argument or reframing; headline-level.",
+      "ingested_date": "2026-12-06",
+      "review_dates": [
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-13",
+        "2026-12-22",
+        "2027-01-10"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_ke"
+    },
+    {
+      "id": "0b82b4776ba9d4e0bdedbd4b4217fc34aa79807a",
+      "title": "La Monte Young Dies at 91",
+      "one_line": "Obituary of a minimalist composer; notable figure but no new argument or reframing.",
+      "ingested_date": "2026-12-06",
+      "review_dates": [
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-13",
+        "2026-12-22",
+        "2027-01-10"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Pitchfork"
+    },
+    {
+      "id": "fb33db13440f5d4aa78ffebbeaa12d9130a3ae5b",
+      "title": "Lost in Transition: Financial Barriers to New Technologies -- by Philippe Aghion, Antonin Bergeaud, Maarten De Ridder, John Van Reenen",
+      "one_line": "Path-dependence plus financial frictions explains why crises stall new-tech innovation, with causal evidence.",
+      "ingested_date": "2026-12-06",
+      "review_dates": [
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-13",
+        "2026-12-22",
+        "2027-01-10"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "NBER"
+    },
+    {
+      "id": "f3643cc7ad4939c87bb79fe5a61a8fef8b49a9fb",
+      "title": "I Went to a Shrimp Welfare Protest",
+      "one_line": "Firsthand EA shrimp-welfare protest that actually changed a supermarket; odd, concrete, thought-provoking.",
+      "ingested_date": "2026-12-06",
+      "review_dates": [
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-13",
+        "2026-12-22",
+        "2027-01-10"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "LessWrong"
+    },
+    {
+      "id": "46ee04a71eb3d0049c142d1c001defc1e6a5f1f5",
+      "title": "Brains Keep Time with Thousands of Cellular Clocks",
+      "one_line": "Thousands of cellular clocks reframes how brains track time; intriguing but thin excerpt.",
+      "ingested_date": "2026-12-06",
+      "review_dates": [
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-13",
+        "2026-12-22",
+        "2027-01-10"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Nautilus"
     }
   ]
 }
