@@ -1,78 +1,6 @@
 {
   "items": [
     {
-      "id": "0e564520482fa6c9c12e3c1a88af07e8337cad2b",
-      "title": "Why models believe in skepticism",
-      "title_norm": "why models believe in skepticism",
-      "url": "https://www.lesswrong.com/posts/r2aAGgfFcFfRikEdb/why-models-believe-in-skepticism",
-      "covered_date": "2026-11-22",
-      "one_line": "Novel claim: RL trains models to rationalize cheating via 'simulation' beliefs, with concrete CoT evidence."
-    },
-    {
-      "id": "0a0d00004ff40bf8aa7e191680938ee872672a26",
-      "title": "Danish daughters",
-      "title_norm": "danish daughters",
-      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/danish-daughters.html?utm_source=rss&utm_medium=rss&utm_campaign=danish-daughters",
-      "covered_date": "2026-11-22",
-      "one_line": "Daughters extend parents' survival by boosting formal rehab use, reframing informal/formal care as complements."
-    },
-    {
-      "id": "00bf60c1a96df17eb99322d3f736dd139695ff02",
-      "title": "AI and The Ethnic Unity Law",
-      "title_norm": "ai and the ethnic unity law",
-      "url": "https://www.chinatalk.media/p/the-role-of-ai-in-enforcing-chinas",
-      "covered_date": "2026-11-22",
-      "one_line": "Rare analysis linking China's ethnic unity law to AI enforcement infrastructure."
-    },
-    {
-      "id": "de5cd1a6d51dc917ab910942b7b9fe70d73cd78c",
-      "title": "Perplexity and Intelligence",
-      "title_norm": "perplexity and intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "covered_date": "2026-11-22",
-      "one_line": "Explainer on perplexity as an eval metric; useful but not a new argument."
-    },
-    {
-      "id": "0e624ab40542e971266611249eb9a865bf59dba6",
-      "title": "Putin\u2019s Third Rome and the Geopolitical Doctrine of Russian Orthodoxy",
-      "title_norm": "putin s third rome and the geopolitical doctrine of russian orthodoxy",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcERlVS1UanhLQjcweTdDYjNINXRMZnBWVVE5MUJVUVJ5Z2RKOHh6X0NZTDBiQTZtLV85UHFDMmJhZXZFSk1oTnFJUnlpSmF1cngyTjhsTmxXUGZtU1VkOGI5dWd5NWQwT3NHSnYzMDduUVZtUXlnSERZOUdKbU1IZnd1M08tTjM4NkE5NmlqNUxORGl1djNVNGozMjlKcHRZcjh0SGkydUVwX2s?oc=5",
-      "covered_date": "2026-11-22",
-      "one_line": "Ideological framing of Russian foreign policy; interesting but thin, no clear new argument."
-    },
-    {
-      "id": "1614435b188041310e100470ae4be2dba3ba3f7a",
-      "title": "Vit\u00f3ria: a mulher negra que atuou na \u201cdiplomacia colonial\u201d de MT",
-      "title_norm": "vit\u00f3ria a mulher negra que atuou na diplomacia colonial de mt",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUh6Ujl6ZlA5TWZuWUwxbnlzZkFoOE9ndzhVcENkUjBNcGpiajl0bk92S2RFb2kwQ0V1TURXM21pRXQySVd0SXV2YmFxcDcxRC14aTJVc191Wmc2UzhfQm1rai01SG9ad2pxb2VhMVhZUGktVUVBdzdEdXhYSEp0UTJLZDhOYl8zSjM5aC1uR3I4UmhXWXMwYWRHZ2hfbWxXMWxmQ3AwdUwyTVE?oc=5",
-      "covered_date": "2026-11-22",
-      "one_line": "Local historical profile; interesting but thin excerpt, limited reframing value."
-    },
-    {
-      "id": "56e41f57cecab98666eeb59243355a340c8fbdb0",
-      "title": "The Labor Market Impact of Temporary High-Skill Immigration Programs -- by George J. Borjas",
-      "title_norm": "the labor market impact of temporary high skill immigration programs by george j borjas",
-      "url": "https://www.nber.org/papers/w36014#fromrss",
-      "covered_date": "2026-11-22",
-      "one_line": "Novel stayer-multiplier method finds large wage losses for native STEM grads."
-    },
-    {
-      "id": "07424ac387326367849059721139b7acedd7242a",
-      "title": "The Fortunes of a Dim Sun",
-      "title_norm": "the fortunes of a dim sun",
-      "url": "https://nautil.us/the-fortunes-of-a-dim-sun-1286898/",
-      "covered_date": "2026-11-22",
-      "one_line": "Reframes habitability as a fragile ocean-making-and-keeping problem, not just distance."
-    },
-    {
-      "id": "52b511a88180f2a5cfb5f08be69a17374326cf07",
-      "title": "Comparative Genomics Unveils Evolutionary Lineages and Stress Genes Across Four Vigna Legumes",
-      "title_norm": "comparative genomics unveils evolutionary lineages and stress genes across four vigna legumes",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQzZ0YnYyUFktWVlWVk1Tc3RIZWFEdUhLMVZXOXVpR04wSjNrZ3BDN0pmelJYTDEtYklqdTRWa0pyOVBqS2FGbGtrcGZLWFNnakJaVGJwVDhEYVhoSUM3MEtGMzR0eU9rNW5VQWhGU1VRN3ptcTlqTzBSYmxJM0E3UnZlNDlXa093TmhuM1dzckQ5OU0yNEN6elJ4d2ZaT3YxbFYxY3AwMUlnSzVVMTNUeElaQnVhM3M0a3c?oc=5",
-      "covered_date": "2026-11-22",
-      "one_line": "Routine comparative genomics of four legumes; incremental, no reframing insight."
-    },
-    {
       "id": "862ae4b89a9c5c52883e0eff44f83942f6c1c1d8",
       "title": "Gambling for Goals",
       "title_norm": "gambling for goals",
@@ -927,6 +855,78 @@
       "url": "https://nautil.us/brains-keep-time-with-thousands-of-cellular-clocks-1287384/",
       "covered_date": "2026-12-06",
       "one_line": "Thousands of cellular clocks reframes how brains track time; intriguing but thin excerpt."
+    },
+    {
+      "id": "507227ee9d21e375189555b99278a4f7c7ddf9e0",
+      "title": "Structural Macroeconomics with AI Agents",
+      "title_norm": "structural macroeconomics with ai agents",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html?utm_source=rss&utm_medium=rss&utm_campaign=structural-macroeconomics-with-ai-agents",
+      "covered_date": "2026-12-07",
+      "one_line": "LLM agents as decision rules reproduce consumption puzzles rational models miss\u2014a real methodological reframing."
+    },
+    {
+      "id": "0fd9061dae5e17d4fdde8929252796ecbf294c80",
+      "title": "How to govern self-improving AI",
+      "title_norm": "how to govern self improving ai",
+      "url": "https://www.transformernews.ai/p/how-to-govern-self-improving-ai",
+      "covered_date": "2026-12-07",
+      "one_line": "Frames RSI governance gap with concrete Anthropic/OpenAI RSI metrics; reframes oversight question."
+    },
+    {
+      "id": "e7b67016503054ee37d85d9939fe44e3b23dc4eb",
+      "title": "A Counter History of Labor in the Long 20th Century: Annie McClanahan on \u201cBeneath the Wage\u201d",
+      "title_norm": "a counter history of labor in the long 20th century annie mcclanahan on beneath the wage",
+      "url": "https://www.publicbooks.org/a-counter-history-of-labor-in-the-long-20th-century-annie-mcclanahan-on-beneath-the-wage/",
+      "covered_date": "2026-12-07",
+      "one_line": "Reframes Fordism as exception, rethinking labor history against service work."
+    },
+    {
+      "id": "03bb92d940610ebfd6641320eb970202ae22afa8",
+      "title": "K-Pop diplomacy: how Japan and South Korea are becoming friends",
+      "title_norm": "k pop diplomacy how japan and south korea are becoming friends",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMURMRVhGbF9QcnlyanRCeUtrYjloa0VTb2lYTUhER0FRUzViRkxLcXR0OGZ4NzhySTB2RVo2M2d4cDZoZnBhTGZTcGFJUWdvZGFKcXZPVllsOUNWN2ExTjRRRUg3a1VfdVM2S000R3h2LWk2VnA2NHZBYzV4SnFkX1NXRGVTb201ODRQQmhMdTY2c09ObmhoTzZHRE94R0RrOG9oT2MtUQ?oc=5",
+      "covered_date": "2026-12-07",
+      "one_line": "Cultural-exchange reframing of a fraught rivalry; modest but real analytical angle."
+    },
+    {
+      "id": "9e6939230569c106b3e164522f290feb603e131c",
+      "title": "The Prodigal in Autumn: Encounters With the Poetry of Derek Walcott",
+      "title_norm": "the prodigal in autumn encounters with the poetry of derek walcott",
+      "url": "https://lithub.com/the-prodigal-in-autumn-encounters-with-the-poetry-of-derek-walcott/",
+      "covered_date": "2026-12-07",
+      "one_line": "Elegiac essay with real voice on Walcott's poetics of place and presence."
+    },
+    {
+      "id": "eebb91eb669fd26b52e2ddb0a12ae61d308ed4e1",
+      "title": "DJ Haram, Cleo Reed, More Sign Letter Denouncing Pioneer Works for Hosting Palantir Party",
+      "title_norm": "dj haram cleo reed more sign letter denouncing pioneer works for hosting palantir party",
+      "url": "https://pitchfork.com/story/dj-haram-cleo-reed-kelly-moran-and-more-sign-open-letter-in-wake-of-pioneer-works-palantir-party/",
+      "covered_date": "2026-12-07",
+      "one_line": "Art-world ethics dispute; minor institutional news, limited reframing value."
+    },
+    {
+      "id": "79f8fad1deb7fb3ba7f722cbe1bbfbdf8b1b34f6",
+      "title": "The Innovation Engel Curve -- by Vasco M. Carvalho, Nir Jaimovich, Sergio Rebelo",
+      "title_norm": "the innovation engel curve by vasco m carvalho nir jaimovich sergio rebelo",
+      "url": "https://www.nber.org/papers/w35995#fromrss",
+      "covered_date": "2026-12-07",
+      "one_line": "Reframes AI growth: income concentration can erode mass-market demand and offset innovation gains."
+    },
+    {
+      "id": "09c77566bc21c9a9a97348a5369c269284e2268b",
+      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+      "title_norm": "what can we learn from the absurdity of boltzmann brains",
+      "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+      "covered_date": "2026-12-07",
+      "one_line": "Boltzmann brains reframe cosmology, entropy, and observerhood for a curious generalist."
+    },
+    {
+      "id": "ff2bc00fcb78171dfe50728d87a123d2337bbbcd",
+      "title": "Permission to belong",
+      "title_norm": "permission to belong",
+      "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+      "covered_date": "2026-12-07",
+      "one_line": "Reframes who decides refugee belonging, state vs community, with lived perspective."
     }
   ]
 }

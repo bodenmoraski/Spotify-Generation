@@ -8631,7 +8631,7 @@
         "2026-12-07",
         "2026-12-26"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Marginal Revolution"
@@ -8699,7 +8699,7 @@
         "2026-12-07",
         "2026-12-26"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "gnews_world_in"
@@ -8716,7 +8716,7 @@
         "2026-12-07",
         "2026-12-26"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "gnews_world_ke"
@@ -8733,7 +8733,7 @@
         "2026-12-07",
         "2026-12-26"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "NBER"
@@ -10692,6 +10692,159 @@
       "retired": false,
       "missed": false,
       "source": "Nautilus"
+    },
+    {
+      "id": "507227ee9d21e375189555b99278a4f7c7ddf9e0",
+      "title": "Structural Macroeconomics with AI Agents",
+      "one_line": "LLM agents as decision rules reproduce consumption puzzles rational models miss—a real methodological reframing.",
+      "ingested_date": "2026-12-07",
+      "review_dates": [
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-23",
+        "2027-01-11"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Marginal Revolution"
+    },
+    {
+      "id": "0fd9061dae5e17d4fdde8929252796ecbf294c80",
+      "title": "How to govern self-improving AI",
+      "one_line": "Frames RSI governance gap with concrete Anthropic/OpenAI RSI metrics; reframes oversight question.",
+      "ingested_date": "2026-12-07",
+      "review_dates": [
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-23",
+        "2027-01-11"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Transformer"
+    },
+    {
+      "id": "e7b67016503054ee37d85d9939fe44e3b23dc4eb",
+      "title": "A Counter History of Labor in the Long 20th Century: Annie McClanahan on “Beneath the Wage”",
+      "one_line": "Reframes Fordism as exception, rethinking labor history against service work.",
+      "ingested_date": "2026-12-07",
+      "review_dates": [
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-23",
+        "2027-01-11"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Public Books"
+    },
+    {
+      "id": "03bb92d940610ebfd6641320eb970202ae22afa8",
+      "title": "K-Pop diplomacy: how Japan and South Korea are becoming friends",
+      "one_line": "Cultural-exchange reframing of a fraught rivalry; modest but real analytical angle.",
+      "ingested_date": "2026-12-07",
+      "review_dates": [
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-23",
+        "2027-01-11"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_in"
+    },
+    {
+      "id": "9e6939230569c106b3e164522f290feb603e131c",
+      "title": "The Prodigal in Autumn: Encounters With the Poetry of Derek Walcott",
+      "one_line": "Elegiac essay with real voice on Walcott's poetics of place and presence.",
+      "ingested_date": "2026-12-07",
+      "review_dates": [
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-23",
+        "2027-01-11"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Literary Hub"
+    },
+    {
+      "id": "eebb91eb669fd26b52e2ddb0a12ae61d308ed4e1",
+      "title": "DJ Haram, Cleo Reed, More Sign Letter Denouncing Pioneer Works for Hosting Palantir Party",
+      "one_line": "Art-world ethics dispute; minor institutional news, limited reframing value.",
+      "ingested_date": "2026-12-07",
+      "review_dates": [
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-23",
+        "2027-01-11"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Pitchfork"
+    },
+    {
+      "id": "79f8fad1deb7fb3ba7f722cbe1bbfbdf8b1b34f6",
+      "title": "The Innovation Engel Curve -- by Vasco M. Carvalho, Nir Jaimovich, Sergio Rebelo",
+      "one_line": "Reframes AI growth: income concentration can erode mass-market demand and offset innovation gains.",
+      "ingested_date": "2026-12-07",
+      "review_dates": [
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-23",
+        "2027-01-11"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "NBER"
+    },
+    {
+      "id": "09c77566bc21c9a9a97348a5369c269284e2268b",
+      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+      "one_line": "Boltzmann brains reframe cosmology, entropy, and observerhood for a curious generalist.",
+      "ingested_date": "2026-12-07",
+      "review_dates": [
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-23",
+        "2027-01-11"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Quanta Magazine"
+    },
+    {
+      "id": "ff2bc00fcb78171dfe50728d87a123d2337bbbcd",
+      "title": "Permission to belong",
+      "one_line": "Reframes who decides refugee belonging, state vs community, with lived perspective.",
+      "ingested_date": "2026-12-07",
+      "review_dates": [
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-23",
+        "2027-01-11"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Aeon"
     }
   ]
 }
