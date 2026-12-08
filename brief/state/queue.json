@@ -8784,7 +8784,7 @@
         "2026-12-08",
         "2026-12-27"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "LessWrong"
@@ -8801,7 +8801,7 @@
         "2026-12-08",
         "2026-12-27"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Marginal Revolution"
@@ -8818,7 +8818,7 @@
         "2026-12-08",
         "2026-12-27"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "ChinaTalk"
@@ -8903,7 +8903,7 @@
         "2026-12-08",
         "2026-12-27"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Nautilus"
@@ -10845,6 +10845,159 @@
       "retired": false,
       "missed": false,
       "source": "Aeon"
+    },
+    {
+      "id": "c3bbbb3d1bcaa52d1638b5371ca7f7bcb02b8a17",
+      "title": "The Day After Cyber Pearl Harbor",
+      "one_line": "Ex-CIA deputy makes a real argument for dropping intel-sharing ban; reframes AI-security debate.",
+      "ingested_date": "2026-12-08",
+      "review_dates": [
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-15",
+        "2026-12-24",
+        "2027-01-12"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "ChinaTalk"
+    },
+    {
+      "id": "8ed7769f3fed10386bd8dd3b7e5443efa2a5fc34",
+      "title": "From Chip War to Cold War?",
+      "one_line": "Argues elite AI/China hawkishness contradicts voters' anti-conflict mood—a real reframing.",
+      "ingested_date": "2026-12-08",
+      "review_dates": [
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-15",
+        "2026-12-24",
+        "2027-01-12"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "n+1"
+    },
+    {
+      "id": "e5330f8ecb27046f9feaefefcfb0daa00b09a5d4",
+      "title": "Whose Language? On Literary Prizes in the Age of AI",
+      "one_line": "Reframes AI-writing panic as a literary-prize legitimacy crisis, with a real point of view.",
+      "ingested_date": "2026-12-08",
+      "review_dates": [
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-15",
+        "2026-12-24",
+        "2027-01-12"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Literary Hub"
+    },
+    {
+      "id": "6600d97c80a93b85c1f0a3c80a8b12cf0c46c0d7",
+      "title": "Questions that are rarely asked",
+      "one_line": "Cowen's infinite-utility thought experiment reframes moral arithmetic in a provocative way.",
+      "ingested_date": "2026-12-08",
+      "review_dates": [
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-15",
+        "2026-12-24",
+        "2027-01-12"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Marginal Revolution"
+    },
+    {
+      "id": "d388740b6bb9d0b4159fa3840f5f3c5b0eba6ddf",
+      "title": "Announcing Our Winter Issue",
+      "one_line": "Unpublished Annie Dillard interview, alive and funny, with real voice and wit.",
+      "ingested_date": "2026-12-08",
+      "review_dates": [
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-15",
+        "2026-12-24",
+        "2027-01-12"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "The Paris Review"
+    },
+    {
+      "id": "72c2257ccceed1b6b856a0739aca58c1f5a169ca",
+      "title": "Why We Need the Black Press",
+      "one_line": "Book review reframing Black Press beyond 'fighting press' framing; modest but real argument.",
+      "ingested_date": "2026-12-08",
+      "review_dates": [
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-15",
+        "2026-12-24",
+        "2027-01-12"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Public Books"
+    },
+    {
+      "id": "0f4f7eca81149063cac8ef4081c3e12b1d413449",
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "one_line": "Reframes distillation vs selection: imitation imports teacher errors, selection entrenches shared ones.",
+      "ingested_date": "2026-12-08",
+      "review_dates": [
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-15",
+        "2026-12-24",
+        "2027-01-12"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "arxiv_cs"
+    },
+    {
+      "id": "105e2c2c62672b835c8c2ba73933c7a67ba390ef",
+      "title": "The whole of capitalism",
+      "one_line": "Beckert reframes capitalism as co-produced by Asia and Europe, not a European export.",
+      "ingested_date": "2026-12-08",
+      "review_dates": [
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-15",
+        "2026-12-24",
+        "2027-01-12"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Aeon"
+    },
+    {
+      "id": "f47de198c97bd2278631ad29888b6c88de1cd5c1",
+      "title": "Everyone is a Suspect in the Age of AI Private Eyes",
+      "one_line": "Reframes AI surveillance as eroding ordinary obscurity, not just privacy.",
+      "ingested_date": "2026-12-08",
+      "review_dates": [
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-15",
+        "2026-12-24",
+        "2027-01-12"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Nautilus"
     }
   ]
 }
