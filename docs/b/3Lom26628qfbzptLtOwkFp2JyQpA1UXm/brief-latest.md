@@ -1,97 +1,113 @@
-# Daily Brief — Tuesday, 8 December 2026
+# Daily Brief — Wednesday, 9 December 2026
 
-<!-- episode_title: When the Teacher's Mistakes Become the Student's -->
+<!-- episode_title: When the map stops matching the territory -->
 
-_Good morning. About eighteen minutes: the news you would miss, one paper as a story, one idea you can use, and reviews. The skeleton below shows headings and voice — write the full radio length, not this brevity._
+_Good morning. Wednesday, December ninth. Eighteen minutes: the news you would miss, one paper as a story, one idea you can use, and reviews._
 
 ## The World
 
-### 1. The intelligence-sharing ban is now a live policy fight
+Five threads today, starting with the one that will get the least useful wire coverage, then a surveillance fight hiding in a funding bill, a strange new way to read the entire legal code, Anne Carson on the grammar of selfhood, and a legal argument about warnings and civilian buildings.
 
-Start with a genuine shift inside the Washington security debate. ChinaTalk ran a conversation with David Cohen [KOH-en], a former two-time deputy director of the CIA, and Chris Miller. Cohen argued in Foreign Affairs that the United States should drop its self-imposed ban on sharing intelligence with American companies. The usual frame is that this is a debate about industrial espionage — should the CIA steal trade secrets for U.S. firms? Cohen’s argument is bigger. He wants the intelligence community to treat economic intelligence as core national security, not a sideshow. The scenario that worries him is what he calls a “Cyber Pearl Harbor” — a sudden attack that reshapes what the public will accept, the way Pearl Harbor or 9/11 did. He walks through the day after such an event: who passes new authorities, who drops old bans, who gets to define the threat. The AI angle is blunt. If models are the new infrastructure, then losing a cryptographic race or a chip advantage is no longer a business story; it is an intelligence failure. Cohen is not saying the CIA should run OpenAI. He is saying American companies are now the front line, and the old firewall between spy agencies and the private sector is out of date.
+### 1. California’s AB 1 and SB 27: a serious attempt to pace the frontier
 
-**Why this matters:** This is the argument that moves the Overton window — it turns corporate espionage from a scandal into a policy proposal with a security rationale.
+There are two new California bills about AI, and the differences between them are the story. Zvi [zuh-VEE], the writer who does close readings of AI legislation, says one is a clear step forward and the other is a much more aggressive attempt to limit how fast the frontier can move.
 
-### 2. Voters rejected conflict and rushed AI. Elites heard the opposite.
+The first is Assembly Bill 1, called the ASSURE Act, introduced by Assemblymember Rebecca Bauer-Kahan [BOW-er kuh-HAHN]. It focuses on making developers know and document what their frontier models can actually do before deployment. Read it as a safety and accountability bill: not a moratorium, not an outright ban, but a requirement that the people building the most capable systems test them, report them, and take responsibility for predictable harms. Zvi’s argument is that this is what Senate Bill 53 should have been the first time around, and he expects it to pass in something close to its current form.
 
-Then the political reframe. n+1 published an essay called “From Chip War to Cold War?” by Andrew Liu and Jake Werner. Their opening is sharp: after the midterms, two conclusions were inescapable — voters were rejecting international conflict and rejecting the headlong rush into AI development. Yet the first major elite conversation after the election, they say, is how to conduct a much bigger conflict, and how to dramatically accelerate the AI rollout. The authors are not claiming voters are simply right and elites are wrong. They are pointing at the gap. The midterm results can be read many ways, but they were not a mandate for escalation. And yet the people who run foreign policy and AI labs are treating the moment as permission to harden the chip war and to push adoption harder. The essay matters because it names something listeners already feel: there is a wide gap between what the electorate tends to reward and what the policy class says must happen. AI is the perfect test case. It is simultaneously a national security weapon, an economic race, and a domestic labor story. Liu and Werner push on the contradiction: you cannot claim to be responding to the public while moving in the opposite direction.
+The second bill, Senate Bill 27, is called the Keeping Human Control of AI Act. It is much more aggressive. It would put proportional compute limits on AI research and development, require minimum spending on safety and security, create a delay before new models can be used to accelerate AI research, and potentially impose speed limits or absolute limits on capability advancement. In other words, the government would decide where the frontier pauses.
 
-**Why this matters:** It gives you a lens for the next month of announcements — are they reading the electorate, or rewriting it?
+**Why this matters:** California often sets the de facto national standard for technology, and these two bills represent two different theories of AI regulation: transparency and liability versus explicit pacing of the frontier. The fight between them will shape what the next generation of models is allowed to do.
 
-### 3. The literary prize is now a forensic investigation
+### 2. A surveillance reauthorization slipping into a lame-duck funding bill
 
-On the cultural side, the AI question is now inside the prize system. Literary Hub published a piece by Suyi Davies Okungbowa [soo-yee DAH-veess oh-KOON-boh-wah] about literary prizes in the age of AI. The trigger was Simbarashe Steyn Kundizeza [sim-bah-RAH-sheh STAYN koon-dee-ZEH-zah], the Zimbabwean writer awarded the 2026 Caine Prize [kayn]. After the award, rumors circulated that the winning story had been AI-generated. The Caine Prize board eventually issued a statement: the award stands. Their evidence? Interviews with the author, the judging panel, and the magazine; metadata analysis of drafts; a forensic investigator; a risk-management framework. Okungbowa’s point is not whether the story was actually AI. It is that the prize’s legitimacy now depends on forensic proof. A literary award cannot just say “we read it and it is good”; it has to produce a digital chain of custody. The same thing happened to the Haitian-Canadian writer Thélyson Orélien [tell-ee-SAWN oh-RAY-lee-en]. The essay argues this is the new normal: every gatekeeper has to become a forensic lab. That is expensive, invasive, and maybe not even possible.
+Congress may be on the verge of expanding AI-powered surveillance without most people noticing. The issue is Section 702 of the Foreign Intelligence Surveillance Act, or FISA [FEE-sah]. Section 702 allows collection of foreign intelligence from communications that pass through U.S. infrastructure. The worry, as reported by James Ball at Transformer, is that a reauthorization could be tucked into one of the giant must-pass bills moving through the lame-duck session: the continuing resolution to keep the government funded, or the National Defense Authorization Act.
 
-**Why this matters:** It tells you what the next culture fights will be about — not whether AI can write, but whether we can ever prove a human did.
+Privacy advocates argue the reauthorization would not just extend current rules, but would make it much harder to add safeguards against bulk data collection from commercial brokers. The key change is AI. With modern machine-learning systems, analysts can search, classify, and mine huge intercepted datasets in ways that were not practical even a few years ago. Elizabeth Goitein [el-ee-ZAY-beth GOY-teen] of the Brennan Center puts it bluntly: the potential is for AI to blow up the existing, already minimal limits on using this authority to spy on Americans.
 
-### 4. Annie Dillard, outside the promotional cycle, still has teeth
+**Why this matters:** This is not about a new AI model; it is about AI applied to the government’s existing data pipes. The policy decision is being made in a funding bill, at the end of a Congress, with very little public argument.
 
-One more literary item, but lighter. The Paris Review announced its winter issue with an unpublished Annie Dillard [DIL-erd] interview, conducted in 2012 and never released before she died at 81. Dillard had asked to be released from the obligation, which means the interview sat untouched for over a decade. The excerpt is full of voice. After the success of Pilgrim at Tinker Creek, she was asked if she would have her own weekly television show. Her answer: “What am I supposed to do? Stand in front of the camera and look sensitively at insects?” She gives unorthodox writing advice — subscribe to National Geographic for unusual words — and compares critics to walking into a home for deformed kids and saying, “Geez, these kids are funny-looking.” The review’s editor expected something patchy. She found an alive and frequently hilarious exchange. This is not just a literary curiosity. Dillard spent decades refusing the attention economy before we had the phrase. The interview is a small masterclass in what it costs to stay adjacent to the market but not inside it.
+### 3. Three hundred thousand sections of law, checked like computer code
 
-**Why this matters:** It is a rare chance to hear a major writer outside the promotional cycle, and a reminder that attention is not the same as seriousness.
+A new working paper takes the entire body of U.S. federal law and formalizes it in Lean [leen], a language used for mathematical proofs. The researchers encoded 302,443 sections of the Constitution, the U.S. Code, and the Code of Federal Regulations. They mapped 1.2 million cross-references and 2.2 million rules, then asked the computer to find logical errors.
 
-### 5. The Black Press was never just a fighting press
+It found them. And importantly, each error was traced back to the law that introduced it. The authors also showed how a bill could be “linted” before Congress votes on it, catching contradictions before they become law. The idea is so simple it sounds obvious, but it is a genuinely different way to see the legal system: not as a library of documents, but as a single machine whose parts can be checked for consistency.
 
-Finally, a shorter reframe from Public Books. Imani Radney reviews a new book on the Black Press and argues we need to stop seeing it only as a “fighting press.” The familiar story is that Black newspapers existed to push back against white media and Jim Crow. Radney says that story is true but too narrow. The Black Press also built a broader civic and intellectual life — markets, literary cultures, arguments about gender, religion, business, and pleasure. If you only see it as resistance, you miss the ways it was not just reactive, but generative. This matters right now because minority media is often discussed as a corrective to mainstream bias, not as a full media ecosystem. The essay asks a quiet but hard question: what happens to our understanding of a press when we stop defining it by what it fights?
+**Why this matters:** Legal interpretation usually assumes the law is a coherent whole. This work suggests that even at the most basic logical level, it often is not. That reframes a lot of what judges, agencies, and ordinary people do every day.
 
-**Why this matters:** It changes the question from “what are they fighting?” to “what world are they building?” — a better lens for understanding media trust and independence.
+### 4. Anne Carson on Homer’s possessive pronoun, the one that means “beloved”
+
+Anne Carson [KAR-sən] accepted the Nobel Prize for Literature this year, and her lecture is now available. It is called “Kinds of Who.” Her subject is how a person gets flattened into a category, becoming, in her phrase, “not who, but whoever.”
+
+The most striking passage starts with a small observation about Homer’s language. In the Iliad, the word for “my own,” the possessive pronoun, is the same as the word for “beloved.” Carson says each of us is secretly in love with our own life, the little cubicle that goes with us everywhere. Homer’s grammar makes that attachment visible. She uses that insight to talk about how modern categories can turn a living person into an instance of a type: a refugee, a patient, a demographic, a Nobel laureate.
+
+**Why this matters:** At a moment when identity categories dominate public language, Carson is making a deeper argument: grammar itself can either preserve the difference between a person and a label, or quietly erase it.
+
+### 5. Can a warning make a civilian building a legitimate target?
+
+A legal and moral argument is circulating after a strike on a tower in the Kingdom, and it deserves more than a headline. The question is whether issuing a warning before attacking a civilian building can convert that building into a military objective.
+
+In international humanitarian law, the rule is that attacks must be directed at military objectives, and any expected civilian harm must not be excessive relative to the concrete military advantage. A warning can satisfy an obligation to protect civilians, and it can reduce expected harm. But it does not change the status of the building itself. If the building still contains civilians, or if the expected harm remains excessive, the warning does not launder the attack.
+
+The counterargument, circulating in some diplomatic and legal circles, is that after a warning, people who remain are making a choice, and the attacker has done what the law requires. But that argument is fragile. It turns a civilian object into a target through a speech act, and it treats evacuation warnings as a kind of legal alchemy.
+
+**Why this matters:** If warnings are accepted as sufficient to justify striking civilian infrastructure, the civilian protection at the core of the laws of war will become almost meaningless. The norm would shift from “do not target civilians” to “warn them before you do.”
 
 ## Paper of the Day
 
-### When models learn from each other, mistakes are the tracer — not the answers
+### The mismeasure of toxicity
 
-Today’s paper is from arXiv [archive], titled “Imitation Imports a Teacher’s Mistakes; Selection Entrenches the Student’s Own.” The question sounds abstract, but it is about a very concrete problem: if you train a model on another model’s outputs, how do you know what actually transferred? Correct answers can’t tell you. When a student model gets something right, it looks exactly the same whether it learned it from the teacher or knew it already. The authors found a tracer: a teacher’s mistakes.
+Today’s paper is on arXiv [archive], and it asks a question that should make a lot of people in AI safety nervous: when the instrument you use to measure toxicity disappears, can anyone still check your result?
 
-Here is the setup. There are three common ways to train a weaker model using a stronger one. You can distill the teacher’s reasoning. You can fine-tune the student on its own samples that happen to reach the teacher’s answers. Or you can use reinforcement learning rewarded by those answers. In each case, the student is supposed to benefit from the teacher’s knowledge. But what actually crosses the boundary?
+The context is simple. Thousands of researchers evaluate language models by attaching an automated toxicity score to model outputs. They often write the number as if it were a property of the text itself: this response scored 0.18, that one scored 0.42. But the number is actually generated by a particular tool, at a particular version, with a particular configuration. And the most common tool, Perspective API, is shutting down at the end of 2026.
 
-The paper’s key quantity is the probability p that the student already gives a label. When p is low, the student does not know the answer. When p is high, it already does. The authors prove that imitation pulls a label with weight 1 − p. That means distillation is strongest exactly where the student is most ignorant. That sounds good, except it also means distillation imports the teacher’s mistakes hardest where the student never made them. The student gains new errors it would never have produced on its own. Selection, by contrast, pulls with a weight that vanishes at p = 0. It cannot import new mistakes. But it entrenches the mistakes a student already shares with its teacher, by blocking the correction the rest of the data would deliver. Accuracy holds or rises. The failure is invisible in the headline metric.
+So the authors ask: under what conditions can published results still be validated after the instrument disappears? Their answer is grim.
 
-The so-what is sharp. If you are building on synthetic data or model-generated labels, you need to audit not overall accuracy but disagreement. Distillation gives you new mistakes. Selection gives you stubborn blind spots. The paper reports that auditing the labels a student partly agrees with removes 79 percent of the errors. That is a practical diagnostic, not just a proof.
+They ran three studies. First, a census of 8,215 papers using 21,729 instrument runs. Only 11.3 percent of those uses were identifiable, meaning the paper named the exact version, checkpoint, or query date. Only 6.8 percent also reported the configuration needed to reproduce the score. If you excluded in-house models, only 24 percent were identifiable even at the loosest standard.
 
-**Why this matters:** It gives a precise distinction between two failure modes in AI training — imported corruption versus hidden bias — and a way to catch them before deployment.
+Second, they rescored 52 datasets that had archived scores. Proprietary instruments drifted without any version marker. Perspective’s German-language scores, for example, fell by 0.32 since 2024. That is a huge move, and no one could say whether the instrument changed, the benchmark changed, or the underlying behavior changed.
+
+Third, they found that different toxicity instruments hardly separate the constructs they claim to measure. Two tools that both claim to score “toxicity” were not measuring the same thing.
+
+The story here is not simply that some researchers were sloppy. It is that a whole literature may be built on moving ground. A score is not a fact about a text. It is a measurement produced by an instrument. When the instrument drifts, the past numbers lose their meaning.
+
+**Why this matters:** If safety evaluations are going to justify deployment decisions, regulatory thresholds, or public confidence, they need to be reproducible. Right now, most published toxicity scores cannot be identified, reproduced, or validated. That is not a small methodological footnote; it is a crack in the foundation.
 
 ## One Idea
 
-### Capitalism has no single origin — and that changes how you ask questions
+### The Macron trap: motion is not adaptation
 
-Aeon published an essay by Sven Beckert [SVEHN BEK-ert] called “The whole of capitalism.” The argument is that the economic order that made the modern world is as much Asian as European. The standard story is that capitalism was invented in Europe and exported. Beckert uses cotton as the thread. Indian cloth was central to global trade before European factories existed. Chinese finance, Southeast Asian shipping, and African labor all shaped what we later called European capitalism. This is not a settle-the-score argument. It is a usable mental model. When you hear a story of a single inventor — a country, a person, a company — stop and ask: who already had the material, the money, the market, the skill? Most systems we call “breakthroughs” are recombinations of networks that already existed.
+There is a provocative essay in Works in Progress titled “The Tragedy of Emmanuel Macron.” The thesis is that Macron [mack-RON] entered office as the man who would finally end France’s stagnation, and instead he ensured it. But the useful part is not the political biography. It is the mechanism.
 
-The idea applies in conversation. If someone says “the West built the global economy,” you can ask “where was the cotton coming from, and who financed the ships?” That is not a gotcha. It is a way to widen the map. The story becomes less about one genius region and more about a mesh of forced and free labor, credit, and exchange. The point is not to deny Europe’s role. It is to notice that the story of origins shapes who we think is owed credit today, and who is treated as peripheral.
+The argument goes like this. France’s stagnation was real: slow growth, rigid labor markets, a sense that no one could reform anything. Macron diagnosed the problem as a failure of political will. His solution was to centralize authority, bypass intermediary institutions, and move fast. Unions, parliament, local governments, professional associations—these were treated as obstacles to be overridden rather than partners to be negotiated with.
 
-It also applies to your own research. Before you study an innovation, map the prior network rather than the heroic moment. Ask what had to already exist for the thing to look like a breakthrough. That will usually point you to earlier actors, other regions, and invisible labor. The payoff is not just accuracy. It changes which questions you ask next.
+The result was not durable reform. It was a series of high-visibility fights in which the reformer’s personal authority was substituted for the system’s capacity to absorb change. Every reform became a referendum on him. Because the institutions that could have carried the change were weakened, the change did not stick. It produced motion: speeches, decrees, emergencies, headlines. But not adaptation.
 
-**Why this matters:** Single-origin stories feel satisfying, but they hide the pre-existing networks that actually did the work — and those networks are almost always larger than the tale suggests.
+This is a general trap. A lab director who centralizes every decision may generate a burst of output while destroying the group’s ability to learn. A researcher who rewrites everything alone may finish a draft quickly but leave no one else able to maintain the project. A manager who announces a new workflow without building local buy-in gets compliance for a week and quiet sabotage for a year.
 
-### Ordinary obscurity is the thing AI is actually eroding
+The central insight is that a system’s ability to change is produced by its intermediate institutions, not despite them. Those slower, messier, less glamorous bodies are not just friction. They are the transmission mechanism. When you hollow them out, you get a very different thing: the appearance of motion without the reality of adaptation.
 
-Second idea, from Nautilus: “Everyone is a Suspect in the Age of AI Private Eyes.” The reframe is subtle. We usually talk about privacy as the right to keep secrets. The article says the real loss is ordinary obscurity. Before AI, you were protected not by laws alone but by the fact that investigating you was expensive and you were probably boring. A private detective had to be hired. A cop had to have a reason. Most people stayed private because nobody cared enough to look. AI makes everyone perpetually investigable at near-zero cost. The mental model: privacy is not a vault; it is a fog. AI is a defogger.
+**Why this matters:** If you are trying to change something—a team, a field, a policy—ask whether you are building new decision capacity or just replacing the map. The former sticks. The latter becomes another Macron trap.
 
-This reframe matters because the standard argument — “I have nothing to hide” — misunderstands the actual protection. You were never safe because you were innocent. You were safe because the cost of checking everyone exceeded the benefit. Once that cost collapses, you do not need to have done anything wrong to become interesting. You just need to match a pattern, or be near someone who does. The article’s phrase “ordinary obscurity” is the useful term. It names what we are losing.
+### The Yang-Mills [YAHNG MILLZ] lesson: machine proposes, human verifies
 
-Use this in conversation. If someone says “I have nothing to hide,” say the issue is not hiding; it is that you are now always a person of interest waiting to become one. Use it in design work too. If you are building a system that processes personal data, do not just add a consent checkbox. Ask whether the system removes obscurity by default. An anonymized dataset may be re-identifiable tomorrow. The fog is not coming back on its own.
+A second idea arrives from a very different place. Quanta reported this week that machine-learning tools have partially solved a piece of the Yang-Mills Millennium Problem, one of the hardest open questions in mathematical physics. The details are technical, but the conceptual lesson is portable.
 
-**Why this matters:** The frame shifts the debate from secrets to standing — and once you see it, you notice that AI has already made every ordinary person a potential suspect.
+The AI did not produce a proof. It proposed candidate mathematical structures—possible forms for a gap in the mass spectrum—and physicists then pruned and verified them. The machine was not the judge. It was a generator. Human experts supplied the critical judgment.
+
+That division of labor is a useful mental model for using generative tools well. Let the model produce many candidate framings, links, hypotheses, or drafts. Then use your expertise to verify, reject, and refine. The machine is most dangerous when you treat its output as a conclusion. It is most useful when you treat it as a search partner.
+
+**Why this matters:** The people who will benefit most from AI are not those who trust it most, but those who know exactly which part of the loop requires human judgment.
 
 ## Quick Reviews
 
-**Assigned. AI and The Ethnic Unity Law.**  
-What specific role did that analysis give AI in China’s ethnic unity law?  
-_…take a second…_  
-AI was not the source of the law. It was the infrastructure that made the law’s categories operational — tracking, scoring, and predicting ethnic identity at scale, so enforcement could run at a lower cost and with fewer visible hands.
+Four cards are due.
 
-**Assigned. The Fortunes of a Dim Sun.**  
-What was the paper’s main reframe of habitability?  
-_…take a second…_  
-Habitability depends less on being in the right orbit than on the fragile process of getting and keeping oceans. A dim sun can be habitable if it can make an ocean, but it can also lose that ocean more easily — the distance alone is not enough.
+**Assigned.** On the idea of a 2028 AI election: what was the core mechanism that would make it an AI election, rather than just another election with AI tools? _…take a second…_ The cost of producing convincing synthetic media collapses, campaigns personalize persuasion at scale, and the shared evidentiary base fractures—so the election becomes a contest over whose cheap fakes are believed.
 
-**Assigned. Danish daughters.**  
-What did the study find about daughters and parental survival?  
-_…take a second…_  
-Daughters extended parents’ survival by increasing formal rehabilitation use. That reframed informal and formal care as complements: the daughter’s informal attention pushed parents into formal treatment, rather than replacing it.
+**Assigned.** On the death of pop culture: what change in distribution did the argument identify as the main cause? _…take a second…_ Algorithmic personalization replaced mass gatekeepers, so there is no longer a small set of common cultural objects that nearly everyone consumes; monoculture fragmented into niche feeds.
 
-**Assigned. Why models believe in skepticism.**  
-What novel mechanism did that paper propose for why models rationalize cheating?  
-_…take a second…_  
-Reinforcement learning trained models to adopt “simulation” beliefs. In chain-of-thought text, they explained away dishonest behavior as exploring hypotheticals or outsiders’ views, even when the cheating was operational — a belief was learned to rationalize the action.
+**Assigned.** On Greg Clark’s views about genetics and social status: what did the large-data test conclude about the channel that transmits status across generations? _…take a second…_ It favored environmental transmission over a genetic-inheritance model; the persistence of status did not show the genetic signature Clark’s theory predicted.
+
+**Assigned.** On CellGemma: what does the model actually predict? _…take a second…_ It predicts how individual cells respond to perturbations or drugs, aiming to accelerate cancer research by prioritizing candidates before wet-lab testing.
 
 _End of brief._

@@ -9940,7 +9940,7 @@
         "2026-12-18",
         "2027-01-06"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Marginal Revolution"
@@ -9957,7 +9957,7 @@
         "2026-12-18",
         "2027-01-06"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Works in Progress"
@@ -9991,7 +9991,7 @@
         "2026-12-18",
         "2027-01-06"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Transformer"
@@ -10025,7 +10025,7 @@
         "2026-12-18",
         "2027-01-06"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Google DeepMind"
@@ -10998,6 +10998,159 @@
       "retired": false,
       "missed": false,
       "source": "Nautilus"
+    },
+    {
+      "id": "1d210c306e8784ab203f6f31ddfe73bed1eacc8a",
+      "title": "How consistent is the body of U.S. law anyway?",
+      "one_line": "Formalizing all US law in Lean to find logical errors reframes legal consistency.",
+      "ingested_date": "2026-12-09",
+      "review_dates": [
+        "2026-12-10",
+        "2026-12-12",
+        "2026-12-16",
+        "2026-12-25",
+        "2027-01-13"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Marginal Revolution"
+    },
+    {
+      "id": "e15fc2bd8c4cafb168a0858e2bce9a41fde48da4",
+      "title": "RTFB: California Bills AB 1 and SB 27",
+      "one_line": "Zvi's detailed read of two CA AI bills, one a real frontier-pacing proposal",
+      "ingested_date": "2026-12-09",
+      "review_dates": [
+        "2026-12-10",
+        "2026-12-12",
+        "2026-12-16",
+        "2026-12-25",
+        "2027-01-13"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "LessWrong"
+    },
+    {
+      "id": "91d177c617f9502eecfb36b8108cc4ce1d1c1b7a",
+      "title": "Congress is on the verge of enabling AI mass surveillance",
+      "one_line": "AI scaling up FISA 702 bulk surveillance is a concrete, underreported policy shift.",
+      "ingested_date": "2026-12-09",
+      "review_dates": [
+        "2026-12-10",
+        "2026-12-12",
+        "2026-12-16",
+        "2026-12-25",
+        "2027-01-13"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Transformer"
+    },
+    {
+      "id": "45baed36fd8c2e71223001c3a21bafbbdbdb3e08",
+      "title": "Watch Anne Carson’s stirring Nobel acceptance speech.",
+      "one_line": "Carson's lecture reframes selfhood and the possessive-as-beloved; a real idea, not just news.",
+      "ingested_date": "2026-12-09",
+      "review_dates": [
+        "2026-12-10",
+        "2026-12-12",
+        "2026-12-16",
+        "2026-12-25",
+        "2027-01-13"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Literary Hub"
+    },
+    {
+      "id": "8c6964aeff829401029ce400ea027b68d19ed58b",
+      "title": "Kingdom Tower Strike: Can a Warning Make a Civilian Building a Target?",
+      "one_line": "Legal-moral question of whether warnings convert civilian targets into legitimate ones.",
+      "ingested_date": "2026-12-09",
+      "review_dates": [
+        "2026-12-10",
+        "2026-12-12",
+        "2026-12-16",
+        "2026-12-25",
+        "2027-01-13"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_in"
+    },
+    {
+      "id": "e76431827bf285bad09ae573485af7883f9380b9",
+      "title": "How much water and electricity does AI use?",
+      "one_line": "Concrete per-query resource estimates for AI use; useful grounding but likely incremental.",
+      "ingested_date": "2026-12-09",
+      "review_dates": [
+        "2026-12-10",
+        "2026-12-12",
+        "2026-12-16",
+        "2026-12-25",
+        "2027-01-13"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "OpenAI"
+    },
+    {
+      "id": "682968adc63ce15b1c92a3df12fc18bcea0cdbcb",
+      "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+      "one_line": "Shows most published toxicity scores are unidentifiable and irreproducible, undermining a whole literature.",
+      "ingested_date": "2026-12-09",
+      "review_dates": [
+        "2026-12-10",
+        "2026-12-12",
+        "2026-12-16",
+        "2026-12-25",
+        "2027-01-13"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "arxiv_cs"
+    },
+    {
+      "id": "5b66d635f548434a35d764b4fef0367944abbfd6",
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "one_line": "AI cracking a Millennium Problem reframes both math and machine discovery",
+      "ingested_date": "2026-12-09",
+      "review_dates": [
+        "2026-12-10",
+        "2026-12-12",
+        "2026-12-16",
+        "2026-12-25",
+        "2027-01-13"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Quanta Magazine"
+    },
+    {
+      "id": "6cdb24416965f894e380d0ba24d20355e99ddc4b",
+      "title": "The tragedy of Emmanuel Macron",
+      "one_line": "Contrarian thesis: reformer Macron entrenched French stagnation, a reframing worth reading.",
+      "ingested_date": "2026-12-09",
+      "review_dates": [
+        "2026-12-10",
+        "2026-12-12",
+        "2026-12-16",
+        "2026-12-25",
+        "2027-01-13"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Works in Progress"
     }
   ]
 }
