@@ -5,74 +5,68 @@
     <link>https://bodenmoraski.github.io/Spotify-Generation/b/3Lom26628qfbzptLtOwkFp2JyQpA1UXm/brief-latest.md</link>
     <description>Curated daily markdown brief (Studio / any podcast app).</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:20:00 GMT</lastBuildDate>
     <item>
-      <title>When the map stops matching the territory</title>
+      <title>What we cannot map, we cannot manage</title>
       <link>https://bodenmoraski.github.io/Spotify-Generation/b/3Lom26628qfbzptLtOwkFp2JyQpA1UXm/brief-latest.md</link>
       <guid isPermaLink="false">https://bodenmoraski.github.io/Spotify-Generation/b/3Lom26628qfbzptLtOwkFp2JyQpA1UXm/brief-latest.md</guid>
-      <pubDate>Wed, 09 Dec 2026 05:20:00 GMT</pubDate>
-      <description># Daily Brief — Wednesday, 9 December 2026
+      <pubDate>Thu, 10 Dec 2026 05:20:00 GMT</pubDate>
+      <description># Daily Brief — Thursday, 10 December 2026
 
-&lt;!-- episode_title: When the map stops matching the territory --&gt;
+&lt;!-- episode_title: What we cannot map, we cannot manage --&gt;
 
-_Good morning. Wednesday, December ninth. Eighteen minutes: the news you would miss, one paper as a story, one idea you can use, and reviews._
+_Good morning. About eighteen minutes: the news you would miss, one paper as a story, one idea you can use, and retrieval practice._
 
 ## The World
 
-Five threads today, starting with the one that will get the least useful wire coverage, then a surveillance fight hiding in a funding bill, a strange new way to read the entire legal code, Anne Carson on the grammar of selfhood, and a legal argument about warnings and civilian buildings.
+### 1. The price-elasticity gap that should make economists nervous
 
-### 1. California’s AB 1 and SB 27: a serious attempt to pace the frontier
+Start with a problem that sounds like a seminar exercise but is actually a crack in the floor of empirical economics. A new working paper compares two ways of measuring how shoppers respond to price changes. The authors — Ioannis Stamatopoulos [yo-AH-nis stah-mah-TOH-poo-los], Robert L. Bray, and Robert Evan Sanders — ran experiments in 82 test stores of a Midwestern grocery chain while comparing 34 control stores. They generated 392,648 price changes over 35 weeks. In the experimental stores, the average price elasticity was minus 0.31. In the observational data, it was minus 2.02. That is not a rounding error. A price cut that looks like a blockbuster demand win in the observational data looks nearly flat in the experiment. The authors tried to reconcile the gap with promotions, event studies, base prices, longer-term effects, price magnitude, and four different instruments. None worked.
 
-There are two new California bills about AI, and the differences between them are the story. Zvi [zuh-VEE], the writer who does close readings of AI legislation, says one is a clear step forward and the other is a much more aggressive attempt to limit how fast the frontier can move.
+**Why this matters:** Hundreds of pricing decisions, antitrust analyses, and trade models rely on observational elasticity estimates; if those numbers are six times too large, the standard tool is measuring something other than real consumer response.
 
-The first is Assembly Bill 1, called the ASSURE Act, introduced by Assemblymember Rebecca Bauer-Kahan [BOW-er kuh-HAHN]. It focuses on making developers know and document what their frontier models can actually do before deployment. Read it as a safety and accountability bill: not a moratorium, not an outright ban, but a requirement that the people building the most capable systems test them, report them, and take responsibility for predictable harms. Zvi’s argument is that this is what Senate Bill 53 should have been the first time around, and he expects it to pass in something close to its current form.
+### 2. AlphaFold Kinome maps the cell’s internal wiring
 
-The second bill, Senate Bill 27, is called the Keeping Human Control of AI Act. It is much more aggressive. It would put proportional compute limits on AI research and development, require minimum spending on safety and security, create a delay before new models can be used to accelerate AI research, and potentially impose speed limits or absolute limits on capability advancement. In other words, the government would decide where the frontier pauses.
+Next, an AI story that is not about chat. DeepMind’s AlphaFold [AL-fuh-fohld] team has released AlphaFold Kinome [KY-nohm], a map of the internal wiring of the cell. The kinome is the set of kinases — enzymes that pass signals by adding phosphate tags to other proteins. For six species, AlphaFold predicted the three-dimensional shapes of these kinases and used those shapes to infer which proteins talk to which. Until now, we had a parts list for cellular signaling, but not a circuit diagram. This is a different kind of AI advance: not generating fluent text, but producing structural hypotheses that wet labs can test. It sits somewhere between a database and a theory of the cell.
 
-**Why this matters:** California often sets the de facto national standard for technology, and these two bills represent two different theories of AI regulation: transparency and liability versus explicit pacing of the frontier. The fight between them will shape what the next generation of models is allowed to do.
+**Why this matters:** Most drugs work by interrupting some piece of this signaling, and many failures happen because we did not know the actual wiring; a better map changes which drug targets are thinkable.
 
-### 2. A surveillance reauthorization slipping into a lame-duck funding bill
+### 3. California’s Senate Bill 27 tries to cap frontier compute
 
-Congress may be on the verge of expanding AI-powered surveillance without most people noticing. The issue is Section 702 of the Foreign Intelligence Surveillance Act, or FISA [FEE-sah]. Section 702 allows collection of foreign intelligence from communications that pass through U.S. infrastructure. The worry, as reported by James Ball at Transformer, is that a reauthorization could be tucked into one of the giant must-pass bills moving through the lame-duck session: the continuing resolution to keep the government funded, or the National Defense Authorization Act.
+Now a policy fight that could slow the frontier by controlling its scarcest input. California has introduced Senate Bill 27, the Keeping Human Control of AI Act, along with a companion Assembly bill. The LessWrong analysis by Brendan Halstead [BREN-dan HAL-stead] focuses on the bill’s pacing mechanisms, which would take effect on April 1, 2027. At the center is a compute cap on very large frontier developers — companies that spent more than a billion dollars on frontier AI research and development over the previous year and that have trained at least one frontier model. Under the bill, those developers would be limited in the share of compute they can use for frontier research, including training, experiments, and running AI agents. The goal is not to ban AI, but to attach a speed governor to the largest runs.
 
-Privacy advocates argue the reauthorization would not just extend current rules, but would make it much harder to add safeguards against bulk data collection from commercial brokers. The key change is AI. With modern machine-learning systems, analysts can search, classify, and mine huge intercepted datasets in ways that were not practical even a few years ago. Elizabeth Goitein [el-ee-ZAY-beth GOY-teen] of the Brennan Center puts it bluntly: the potential is for AI to blow up the existing, already minimal limits on using this authority to spy on Americans.
+**Why this matters:** Compute is the bottleneck, and California is where the frontier labs live; a binding cap there would be the first serious attempt to pace rather than applaud the race, even if the legal fight is just beginning.
 
-**Why this matters:** This is not about a new AI model; it is about AI applied to the government’s existing data pipes. The policy decision is being made in a funding bill, at the end of a Congress, with very little public argument.
+### 4. A forgotten men’s liberation newspaper complicates feminist history
 
-### 3. Three hundred thousand sections of law, checked like computer code
+Now a piece of cultural history that complicates a story we thought we knew. Public Books has a long read about a forgotten publication called _Brother_ — a men’s liberation newspaper from the second-wave feminist era. Imani Radney [ee-MAH-nee RAD-nee] argues that the paper was not a backlash organ or a men’s-rights prototype. It offered heterosexual men a space to unlearn what it called destructive masculinities, in direct response to the feminist critique of male chauvinism. The piece recovers archives and letters to show men doing the unglamorous work of challenging their own power without demanding that women teach them. It is a useful reminder that the past is rarely as clean as the culture-war version.
 
-A new working paper takes the entire body of U.S. federal law and formalizes it in Lean [leen], a language used for mathematical proofs. The researchers encoded 302,443 sections of the Constitution, the U.S. Code, and the Code of Federal Regulations. They mapped 1.2 million cross-references and 2.2 million rules, then asked the computer to find logical errors.
+**Why this matters:** It gives a usable past to the contemporary question of what men who say they support feminism actually do; the history is stranger and less uniformly hostile than the usual script.
 
-It found them. And importantly, each error was traced back to the law that introduced it. The authors also showed how a bill could be “linted” before Congress votes on it, catching contradictions before they become law. The idea is so simple it sounds obvious, but it is a genuinely different way to see the legal system: not as a library of documents, but as a single machine whose parts can be checked for consistency.
+### 5. Life drawing as an offline practice of attention
 
-**Why this matters:** Legal interpretation usually assumes the law is a coherent whole. This work suggests that even at the most basic logical level, it often is not. That reframes a lot of what judges, agencies, and ordinary people do every day.
+Finally, a short essay that is really about attention. The painter Sam McKinniss [SAM muh-KIN-iss] writes in The Paris Review about taking up life drawing during a miserable New York winter. He describes the city as an open-air drug market for iPhone addicts, everyone hunched over, posture ruined, taxes financing projects they watch on screens. The life drawing class is deliberately offline: a room, a model, graphite on paper, no feed to refresh. The essay is not nostalgic. It is angry about what phones have done to looking. The argument is that drawing from a live body is a practice of sustained attention that technology cannot optimize.
 
-### 4. Anne Carson on Homer’s possessive pronoun, the one that means “beloved”
-
-Anne Carson [KAR-sən] accepted the Nobel Prize for Literature this year, and her lecture is now available. It is called “Kinds of Who.” Her subject is how a person gets flattened into a category, becoming, in her phrase, “not who, but whoever.”
-
-The most striking passage starts with a small observation about Homer’s language. In the Iliad, the word for “my own,” the possessive pronoun, is the same as the word for “beloved.” Carson says each of us is secretly in love with our own life, the little cubicle that goes with us everywhere. Homer’s grammar makes that attachment visible. She uses that insight to talk about how modern categories can turn a living person into an instance of a type: a refugee, a patient, a demographic, a Nobel laureate.
-
-**Why this matters:** At a moment when identity categories dominate public language, Carson is making a deeper argument: grammar itself can either preserve the difference between a person and a label, or quietly erase it.
-
-### 5. Can a warning make a civilian building a legitimate target?
-
-A legal and moral argument is circulating after a strike on a tower in the Kingdom, and it deserves more than a headline. The question is whether issuing a warning before attacking a civilian building can convert that building into a military objective.
-
-In international humanitarian law, the rule is that attacks must be directed at military objectives, and any expected civilian harm must not be excessive relative to the concrete military advantage. A warning can satisfy an obligation to protect civilians, and it can reduce expected harm. But it does not change the status of the building itself. If the building still contains civilians, or if the expected harm remains excessive, the warning does not launder the attack.
-
-The counterargument, circulating in some diplomatic and legal circles, is that after a warning, people who remain are making a choice, and the attacker has done what the law requires. But that argument is fragile. It turns a civilian object into a target through a speech act, and it treats evacuation warnings as a kind of legal alchemy.
-
-**Why this matters:** If warnings are accepted as sufficient to justify striking civilian infrastructure, the civilian protection at the core of the laws of war will become almost meaningless. The norm would shift from “do not target civilians” to “warn them before you do.”
+**Why this matters:** The piece names a feeling many people have but rarely articulate — that the phone is no longer a tool but an environment; life drawing is one of the few remaining escape hatches.
 
 ## Paper of the Day
 
-### The mismeasure of toxicity
+### Do Generators Think in Pixels?
 
-Today’s paper is on arXiv [archive], and it asks a question that should make a lot of people in AI safety nervous: when the instrument you use to measure toxicity disappears, can anyone still check your result?
+The paper for today asks a question that sounds almost too simple: when an image generator solves a reasoning problem, does it think in pixels or in words? The authors built a diagnostic called PixelProbe [PIK-sel-prohb]. They took 1,800 problems from ten benchmarks — text-only math, visual math, mazes, ARC, Queens — and posed each in paired views. First, solve and draw the answer. Second, draw an answer that the researchers give you. Third, answer in the model’s own words. That comparison is the key. If a model can draw a given answer but cannot produce it from reasoning, then the bottleneck is not the drawing hand; it is the reasoning head.
 
-The context is simple. Thousands of researchers evaluate language models by attaching an automated toxicity score to model outputs. They often write the number as if it were a property of the text itself: this response scored 0.18, that one scored 0.42. But the number is actually generated by a particular tool, at a particular version, with a particular configuration. And the most common tool, Persp</description>
-      <enclosure url="https://bodenmoraski.github.io/Spotify-Generation/b/3Lom26628qfbzptLtOwkFp2JyQpA1UXm/brief-latest.mp3" type="audio/mpeg" length="14261376" />
+They tested generators grouped by where reasoning could happen: in the denoiser, in a vision-language encoder, or in written text. The result was stark. Only one model solved text and visual math, and it did so by reasoning in text, then rewriting the task into an instruction that stated the answer. The pixels did not reason; they illustrated a conclusion already reached in words. All other models — including a unified model with its thinking mode turned on — solved almost nothing. Yet many of those same models could draw a given answer most of the time. One model’s thinking trace stated the correct numeric answer for 28 percent of the problems while its image showed none of them. So the failure is not low-level rendering. It is the absence of visual reasoning.
+
+**Why this matters:** A lot of current excitement about image and video models as general reasoners may be measuring their ability to read text inside an image, not to reason about space, shape, or relation. If we want models that actually think in pixels, we cannot just scale up the same architectures and hope.
+
+## One Idea
+
+### What you cannot map, you cannot manage
+
+Today’s idea comes from ecology, but it transfers to almost anything you manage. The ecologist Nathalie Pettorelli [nah-tah-LEE peh-toh-REL-ee] writes in Aeon that the world runs on ecosystems: they filter water, store carbon, pollinate crops, regulate floods. Yet most nations cannot say which ecosystems they have, where they are, or whether they are failing. That is not because the data do not exist. It is because mapping is treated as a scientific luxury rather than as basic state capacity. There is a governance gap between the systems we depend on and the inventory we have of them.
+
+Pettorelli’s point is that the absence of a map is not neutral. It distributes power to th</description>
+      <enclosure url="https://bodenmoraski.github.io/Spotify-Generation/b/3Lom26628qfbzptLtOwkFp2JyQpA1UXm/brief-latest.mp3" type="audio/mpeg" length="11159040" />
     </item>
   </channel>
 </rss>

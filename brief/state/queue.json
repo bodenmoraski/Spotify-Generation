@@ -8988,7 +8988,7 @@
         "2026-12-10",
         "2026-12-29"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Transformer"
@@ -9005,7 +9005,7 @@
         "2026-12-10",
         "2026-12-29"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Literary Hub"
@@ -9039,7 +9039,7 @@
         "2026-12-10",
         "2026-12-29"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "NBER"
@@ -9073,7 +9073,7 @@
         "2026-12-10",
         "2026-12-29"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Quanta Magazine"
@@ -11151,6 +11151,159 @@
       "retired": false,
       "missed": false,
       "source": "Works in Progress"
+    },
+    {
+      "id": "00d2a1accb1108286e82c3e1bf792cf8b2bc9db8",
+      "title": "Department of Uh Oh",
+      "one_line": "Experimental vs observational price elasticities diverge 6x, undermining empirical demand estimation.",
+      "ingested_date": "2026-12-10",
+      "review_dates": [
+        "2026-12-11",
+        "2026-12-13",
+        "2026-12-17",
+        "2026-12-26",
+        "2027-01-14"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Marginal Revolution"
+    },
+    {
+      "id": "309d0c9ecfc1484b384e126d2ba0cfb3a4b0b49d",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "one_line": "Structural biology as a signal-mapping tool could reframe how we model cellular wiring.",
+      "ingested_date": "2026-12-10",
+      "review_dates": [
+        "2026-12-11",
+        "2026-12-13",
+        "2026-12-17",
+        "2026-12-26",
+        "2027-01-14"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Google DeepMind"
+    },
+    {
+      "id": "8d45f0f2b1ba85e98955db6ec0a13f4a69a18d83",
+      "title": "Analyzing SB 27: Keeping Human Control of AI Act",
+      "one_line": "Concrete compute-cap and deployment-lag policy mechanisms that could actually slow frontier AI",
+      "ingested_date": "2026-12-10",
+      "review_dates": [
+        "2026-12-11",
+        "2026-12-13",
+        "2026-12-17",
+        "2026-12-26",
+        "2027-01-14"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "LessWrong"
+    },
+    {
+      "id": "21a432a5e78778601dd937b9d8066ec7a847ccaf",
+      "title": "Call Me Brother: What a Men’s Liberation Newspaper Tells Us About Second-Wave Feminism",
+      "one_line": "Recovers a forgotten men's-liberation paper, reframing feminist history with a fresh angle.",
+      "ingested_date": "2026-12-10",
+      "review_dates": [
+        "2026-12-11",
+        "2026-12-13",
+        "2026-12-17",
+        "2026-12-26",
+        "2027-01-14"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Public Books"
+    },
+    {
+      "id": "3f08262abc09b38e6727bf075d4a4a318ac5003b",
+      "title": "Unromantic Nudity: The Offline Pleasures of Life Drawing",
+      "one_line": "Personal essay with a real point of view on attention, tech, and making art.",
+      "ingested_date": "2026-12-10",
+      "review_dates": [
+        "2026-12-11",
+        "2026-12-13",
+        "2026-12-17",
+        "2026-12-26",
+        "2027-01-14"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "The Paris Review"
+    },
+    {
+      "id": "abb4ed34fca6a20c2dccd27212d9a6b4d18f1dcb",
+      "title": "Pizza, Pasta, Kokainë",
+      "one_line": "Vivid first-person slice of Albanian narco-corruption, but a fragment without a broader argument.",
+      "ingested_date": "2026-12-10",
+      "review_dates": [
+        "2026-12-11",
+        "2026-12-13",
+        "2026-12-17",
+        "2026-12-26",
+        "2027-01-14"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "n+1"
+    },
+    {
+      "id": "4c82eba0798f0ed0ee509ec31cb8664df945402f",
+      "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+      "one_line": "Cleanly separates reasoning from rendering, showing pixel 'reasoning' is mostly a text shortcut.",
+      "ingested_date": "2026-12-10",
+      "review_dates": [
+        "2026-12-11",
+        "2026-12-13",
+        "2026-12-17",
+        "2026-12-26",
+        "2027-01-14"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "arxiv_cs"
+    },
+    {
+      "id": "9c8eb06c0eac636a8207d34e306f772116d1ccaf",
+      "title": "Our vital systems",
+      "one_line": "Reframes ecosystem mapping as a basic governance gap most nations ignore.",
+      "ingested_date": "2026-12-10",
+      "review_dates": [
+        "2026-12-11",
+        "2026-12-13",
+        "2026-12-17",
+        "2026-12-26",
+        "2027-01-14"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Aeon"
+    },
+    {
+      "id": "9a5920c9b7cdef94314cb19799d6a07443960004",
+      "title": "Demanding the Impossible: Bruno Taut’s Alpine Architektur (1919)",
+      "one_line": "Visionary paper architecture that reframes utopian ambition as a design practice.",
+      "ingested_date": "2026-12-10",
+      "review_dates": [
+        "2026-12-11",
+        "2026-12-13",
+        "2026-12-17",
+        "2026-12-26",
+        "2027-01-14"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Public Domain Review"
     }
   ]
 }
