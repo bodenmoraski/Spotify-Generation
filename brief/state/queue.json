@@ -9141,7 +9141,7 @@
         "2026-12-11",
         "2026-12-30"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Literary Hub"
@@ -9158,7 +9158,7 @@
         "2026-12-11",
         "2026-12-30"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "The Point"
@@ -9175,7 +9175,7 @@
         "2026-12-11",
         "2026-12-30"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "The Paris Review"
@@ -9192,7 +9192,7 @@
         "2026-12-11",
         "2026-12-30"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "NBER"
@@ -11304,6 +11304,159 @@
       "retired": false,
       "missed": false,
       "source": "Public Domain Review"
+    },
+    {
+      "id": "5b1fe46407c61f9cb39c77e442e36ebd22a27ea6",
+      "title": "AI review of local laws (from my email)",
+      "one_line": "AI scales legal review 100x, revealing mass civil-rights violations and a fee-shifting enforcement lever.",
+      "ingested_date": "2026-12-11",
+      "review_dates": [
+        "2026-12-12",
+        "2026-12-14",
+        "2026-12-18",
+        "2026-12-27",
+        "2027-01-15"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Marginal Revolution"
+    },
+    {
+      "id": "6781bf611b516d06978ed0990fb0bb187c5bfb4d",
+      "title": "California’s new AI bills have federal implications",
+      "one_line": "State bills shifting federal preemption calculus is a real reframing of AI policy dynamics.",
+      "ingested_date": "2026-12-11",
+      "review_dates": [
+        "2026-12-12",
+        "2026-12-14",
+        "2026-12-18",
+        "2026-12-27",
+        "2027-01-15"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Transformer"
+    },
+    {
+      "id": "b74bbdc4c4cb03f086c50e53a0bcf275bff4dce3",
+      "title": "Balzac’s “Theory of the Woman of Thirty”",
+      "one_line": "Reframes Balzac's 'woman of thirty' as a portable theory, not just a character.",
+      "ingested_date": "2026-12-11",
+      "review_dates": [
+        "2026-12-12",
+        "2026-12-14",
+        "2026-12-18",
+        "2026-12-27",
+        "2027-01-15"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "The Paris Review"
+    },
+    {
+      "id": "4d4e8313ef486eb18334731b62ae789ddf58088a",
+      "title": "Voyage to Monticello",
+      "one_line": "Reframes how heritage sites stage moral ambiguity around slavery and memory.",
+      "ingested_date": "2026-12-11",
+      "review_dates": [
+        "2026-12-12",
+        "2026-12-14",
+        "2026-12-18",
+        "2026-12-27",
+        "2027-01-15"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Public Books"
+    },
+    {
+      "id": "1adfc2ffaf3f0397c7b692435fc2a32e8be35505",
+      "title": "Sarah Chihaya, bibliophile and memoirist, has died at 44.",
+      "one_line": "Obituary of a critic whose work on illness, body, and reading reframed literary devotion.",
+      "ingested_date": "2026-12-11",
+      "review_dates": [
+        "2026-12-12",
+        "2026-12-14",
+        "2026-12-18",
+        "2026-12-27",
+        "2027-01-15"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Literary Hub"
+    },
+    {
+      "id": "9711ee5d2b635a388ad409c72ce45e4d5aacffae",
+      "title": "Build a bridge: Editorial on water diplomacy and erosion of India-Bangladesh ties",
+      "one_line": "Editorial on water diplomacy reframes a bilateral relationship, but thin excerpt limits novelty.",
+      "ingested_date": "2026-12-11",
+      "review_dates": [
+        "2026-12-12",
+        "2026-12-14",
+        "2026-12-18",
+        "2026-12-27",
+        "2027-01-15"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_in"
+    },
+    {
+      "id": "a468c6b6c88833e18345fb6ad4e52e62819e637e",
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "one_line": "Explains why self-distillation collapses reasoning via usable-information and automaticity framing.",
+      "ingested_date": "2026-12-11",
+      "review_dates": [
+        "2026-12-12",
+        "2026-12-14",
+        "2026-12-18",
+        "2026-12-27",
+        "2027-01-15"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "arxiv_cs"
+    },
+    {
+      "id": "e5dac4b4819b8d6e620bc1b7b1953a3b29f6646c",
+      "title": "The vindication of Ernst Mach?",
+      "one_line": "Reframes Mach vs Planck realism debate as newly settled; portable philosophy-of-science idea.",
+      "ingested_date": "2026-12-11",
+      "review_dates": [
+        "2026-12-12",
+        "2026-12-14",
+        "2026-12-18",
+        "2026-12-27",
+        "2027-01-15"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Aeon"
+    },
+    {
+      "id": "4f5ad7e7b0e133fae853fb2f368a88e218edfdcb",
+      "title": "The AI Avalanche Continues to Sweep Over Math",
+      "one_line": "Reframes AI math progress as quiet, unannounced avalanche reshaping discovery norms.",
+      "ingested_date": "2026-12-11",
+      "review_dates": [
+        "2026-12-12",
+        "2026-12-14",
+        "2026-12-18",
+        "2026-12-27",
+        "2027-01-15"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Quanta Magazine"
     }
   ]
 }

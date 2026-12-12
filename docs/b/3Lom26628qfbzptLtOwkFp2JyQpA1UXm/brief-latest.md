@@ -1,77 +1,91 @@
-# Daily Brief — Thursday, 10 December 2026
+# Daily Brief — Friday, 11 December 2026
 
-<!-- episode_title: What we cannot map, we cannot manage -->
+<!-- episode_title: When the map stops matching the territory -->
 
-_Good morning. About eighteen minutes: the news you would miss, one paper as a story, one idea you can use, and retrieval practice._
+_Good morning. It’s Friday, December 11th. About eighteen minutes: the news you might have missed, one paper as a story, one idea you can use, and your spaced reviews. The spine is the world, but the useful part is what you do with it._
 
 ## The World
 
-### 1. The price-elasticity gap that should make economists nervous
+### 1. India and Bangladesh are drifting, and water is the real current
 
-Start with a problem that sounds like a seminar exercise but is actually a crack in the floor of empirical economics. A new working paper compares two ways of measuring how shoppers respond to price changes. The authors — Ioannis Stamatopoulos [yo-AH-nis stah-mah-TOH-poo-los], Robert L. Bray, and Robert Evan Sanders — ran experiments in 82 test stores of a Midwestern grocery chain while comparing 34 control stores. They generated 392,648 price changes over 35 weeks. In the experimental stores, the average price elasticity was minus 0.31. In the observational data, it was minus 2.02. That is not a rounding error. A price cut that looks like a blockbuster demand win in the observational data looks nearly flat in the experiment. The authors tried to reconcile the gap with promotions, event studies, base prices, longer-term effects, price magnitude, and four different instruments. None worked.
+The English-language wire coverage of India–Bangladesh tensions tends to lead with border rhetoric, visas, or domestic politics. But an editorial in The Telegraph India argues that the deeper erosion is happening around water diplomacy. The argument is not that a single treaty collapsed this week; it is that water has been treated as a technical afterthought while it functions, on the ground, as an emotional and political fault line.
 
-**Why this matters:** Hundreds of pricing decisions, antitrust analyses, and trade models rely on observational elasticity estimates; if those numbers are six times too large, the standard tool is measuring something other than real consumer response.
+The editorial’s framing is blunt: when river-sharing questions are allowed to fester, they become a standing invitation for mistrust. A dry-season shortage stops being an engineering problem and becomes proof that the other side does not respect you. That is a much harder problem to solve than a flow formula. The piece calls for a bridge-building posture, but it is clear-eyed that the bridge has to be built in daily bureaucratic trust, not just in summit photo opportunities.
 
-### 2. AlphaFold Kinome maps the cell’s internal wiring
+**Why this matters:** Water is the variable that can quietly convert diplomatic irritation into a humanitarian and migration crisis — and it does not respect the border line on the map.
 
-Next, an AI story that is not about chat. DeepMind’s AlphaFold [AL-fuh-fohld] team has released AlphaFold Kinome [KY-nohm], a map of the internal wiring of the cell. The kinome is the set of kinases — enzymes that pass signals by adding phosphate tags to other proteins. For six species, AlphaFold predicted the three-dimensional shapes of these kinases and used those shapes to infer which proteins talk to which. Until now, we had a parts list for cellular signaling, but not a circuit diagram. This is a different kind of AI advance: not generating fluent text, but producing structural hypotheses that wet labs can test. It sits somewhere between a database and a theory of the cell.
+### 2. California’s new AI bills are a federal problem in disguise
 
-**Why this matters:** Most drugs work by interrupting some piece of this signaling, and many failures happen because we did not know the actual wiring; a better map changes which drug targets are thinkable.
+The big AI story this week is not a lab release; it is a shift in the regulatory center of gravity. California has introduced a flurry of new AI bills, and the argument from Transformer is that this changes the federal calculus more than most people realize. For months, the case for a strong federal AI law rested partly on the fact that California’s existing state rules were weaker than what Congress might realistically pass. That opened space for a national compromise. Now California is raising its own floor.
 
-### 3. California’s Senate Bill 27 tries to cap frontier compute
+The surrounding atmosphere matters too. Commerce Secretary Howard Lutnick [LUT-nick] has reportedly been calling senators ahead of his confirmation hearing, trying to shift blame for export-control failures to Treasury Secretary Scott Bessent [BESS-ent]. Anthropic [AN-throh-pic] said it no longer thinks it could reliably stop or detect a rogue internal deployment from one of its latest models. Microsoft’s president, Brad Smith, warned that “humanity has lost control” of AI and proposed legally binding guardrails. Put those together and the political need to do something is rising, while the venue for doing it is increasingly contested.
 
-Now a policy fight that could slow the frontier by controlling its scarcest input. California has introduced Senate Bill 27, the Keeping Human Control of AI Act, along with a companion Assembly bill. The LessWrong analysis by Brendan Halstead [BREN-dan HAL-stead] focuses on the bill’s pacing mechanisms, which would take effect on April 1, 2027. At the center is a compute cap on very large frontier developers — companies that spent more than a billion dollars on frontier AI research and development over the previous year and that have trained at least one frontier model. Under the bill, those developers would be limited in the share of compute they can use for frontier research, including training, experiments, and running AI agents. The goal is not to ban AI, but to attach a speed governor to the largest runs.
+**Why this matters:** If California sets the de facto national standard, the AI rulebook gets written in Sacramento, not Washington — and every other state becomes a follower.
 
-**Why this matters:** Compute is the bottleneck, and California is where the frontier labs live; a binding cap there would be the first serious attempt to pace rather than applaud the race, even if the legal fight is just beginning.
+### 3. A former ACLU attorney used AI to find thousands of local civil-rights violations
 
-### 4. A forgotten men’s liberation newspaper complicates feminist history
+Tyler Cowen published a reader letter at Marginal Revolution this week that reads like a legal-industry earthquake in miniature. The writer, a former ACLU attorney, spent a few hours over Thanksgiving having AI review the local codes of roughly 4,700 US cities, towns, and counties — about twelve percent of the total. The AI focused on facial problems, meaning violations visible right in the text of an ordinance. Think rental-inspection laws that allow warrantless entry into apartments.
 
-Now a piece of cultural history that complicates a story we thought we knew. Public Books has a long read about a forgotten publication called _Brother_ — a men’s liberation newspaper from the second-wave feminist era. Imani Radney [ee-MAH-nee RAD-nee] argues that the paper was not a backlash organ or a men’s-rights prototype. It offered heterosexual men a space to unlearn what it called destructive masculinities, in direct response to the feminist critique of male chauvinism. The piece recovers archives and letters to show men doing the unglamorous work of challenging their own power without demanding that women teach them. It is a useful reminder that the past is rarely as clean as the culture-war version.
+It flagged potential violations in about 2,800 places. The writer’s comparison matters: when they were an ACLU attorney, doing this kind of review by hand for a single chapter of a single town could take a full day. The bottleneck was always labor. The enforcement mechanism is also worth noting. Under federal civil-rights law, a city that loses a case often pays the challenger’s attorney’s fees on top of its own. The letter estimates a summary-judgment loss could cost a city between one hundred and three hundred thousand dollars. You do not need to sue all 2,800 places. You need enough credible cases to change the expected cost of keeping a bad ordinance.
 
-**Why this matters:** It gives a usable past to the contemporary question of what men who say they support feminism actually do; the history is stranger and less uniformly hostile than the usual script.
+**Why this matters:** The scarce input in civil-rights enforcement was never law — it was the ability to find the violations cheaply. That input just became abundant.
 
-### 5. Life drawing as an offline practice of attention
+### 4. Balzac invented a theory, not just a woman of thirty
 
-Finally, a short essay that is really about attention. The painter Sam McKinniss [SAM muh-KIN-iss] writes in The Paris Review about taking up life drawing during a miserable New York winter. He describes the city as an open-air drug market for iPhone addicts, everyone hunched over, posture ruined, taxes financing projects they watch on screens. The life drawing class is deliberately offline: a room, a model, graphite on paper, no feed to refresh. The essay is not nostalgic. It is angry about what phones have done to looking. The argument is that drawing from a live body is a practice of sustained attention that technology cannot optimize.
+The Paris Review has a new essay on Honoré de Balzac [AH-noh-ray duh BAL-zak] and his “woman of thirty.” The interesting move is the author’s insistence that Balzac did not simply invent a character; he invented a theory. It arrived in separate narratives, later stitched together, and it became proverbial. Balzac’s line is stark: “A woman’s physiognomy does not begin until thirty. Until that age, the painter finds nothing in their faces but pink and white.”
 
-**Why this matters:** The piece names a feeling many people have but rarely articulate — that the phone is no longer a tool but an environment; life drawing is one of the few remaining escape hatches.
+The essay argues that this was not a plot device. It was a proposition about knowledge, desire, and the point at which a person becomes legible to themselves. The theory outlived the novel and hardened into a cultural script: the idea that a woman’s inner life starts late, after disappointment and experience, rather than in the supposedly blank years before. The Paris Review piece is a reminder that literary history often runs on categories, not just characters. A strong theory can shape expectation long after readers forget the details of the story.
+
+**Why this matters:** It is a lens for why so much fiction and screenwriting still leans on the same late-awakening arc — and why that arc is a choice, not a fact of human development.
+
+### 5. Sarah Chihaya is dead at 44, and her warning about reading still stings
+
+Sarah Chihaya [chee-HAH-yah], the critic, essayist, and professor, died yesterday in Toronto, surrounded by family. She was 44. In April she was diagnosed with multiple system atrophy-C, a rare neurodegenerative disorder. Chihaya’s literary memoir, Bibliophobia, was a finalist for the Pulitzer Prize in 2025. The nominators described it as “an incisive account that illustrates how literary devotion can sustain but also endanger the self.”
+
+That tension was her real subject. She wrote with unusual clarity about reading as refuge, as identity, and as something that can become a hiding place from a body that will not cooperate. Her essays moved between major depression, long Covid, and the pleasures of the life of the mind, never pretending the mind was separate from illness. The obituaries will emphasize her range. The sharper loss is that she named a modern trap: the practice of reading as a way of being alive while also withdrawing from life.
+
+**Why this matters:** Her work makes literary devotion uncomfortable in exactly the way that keeps it honest — and her death makes that challenge impossible to wave away.
 
 ## Paper of the Day
 
-### Do Generators Think in Pixels?
+### When a model teaches itself to stop thinking
 
-The paper for today asks a question that sounds almost too simple: when an image generator solves a reasoning problem, does it think in pixels or in words? The authors built a diagnostic called PixelProbe [PIK-sel-prohb]. They took 1,800 problems from ten benchmarks — text-only math, visual math, mazes, ARC, Queens — and posed each in paired views. First, solve and draw the answer. Second, draw an answer that the researchers give you. Third, answer in the model’s own words. That comparison is the key. If a model can draw a given answer but cannot produce it from reasoning, then the bottleneck is not the drawing hand; it is the reasoning head.
+Today’s paper is from arXiv [archive], and it asks a question you have probably felt if you have used a confident AI recently: why does a model sometimes get faster and dumber at the same time? The paper is called “On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models.”
 
-They tested generators grouped by where reasoning could happen: in the denoiser, in a vision-language encoder, or in written text. The result was stark. Only one model solved text and visual math, and it did so by reasoning in text, then rewriting the task into an instruction that stated the answer. The pixels did not reason; they illustrated a conclusion already reached in words. All other models — including a unified model with its thinking mode turned on — solved almost nothing. Yet many of those same models could draw a given answer most of the time. One model’s thinking trace stated the correct numeric answer for 28 percent of the problems while its image showed none of them. So the failure is not low-level rendering. It is the absence of visual reasoning.
+Start with the technique. On-policy self-distillation is a post-training method in which a model learns from a copy of itself that has been given privileged context, such as the ground-truth answer. In many cases, this produces shorter reasoning and matches or even beats reinforcement learning with verifiable rewards. That sounds like a win: same accuracy, less thinking, cheaper to serve. But on some tasks, the reasoning gets cut so aggressively that accuracy collapses. The paper calls this “thinking collapse.”
 
-**Why this matters:** A lot of current excitement about image and video models as general reasoners may be measuring their ability to read text inside an image, not to reason about space, shape, or relation. If we want models that actually think in pixels, we cannot just scale up the same architectures and hope.
+The researchers asked when and why the collapse happens. They used a framework built around usable information — roughly, how much useful signal about the correct answer the model gets from its own reasoning. Their finding is uncomfortably elegant. The longer and more answer-relevant the privileged context is, the more the student shortens its reasoning. That shortening turns into collapse when the privileged context is a model-generated rollout, especially the model’s own rollout.
+
+To explain why, they borrow a classic distinction from cognitive neuroscience: slow, controlled thinking versus fast, automatic response. With repeated practice, a skill becomes automatic. That is usually good for humans. But here, automaticity is the problem. The model gains so little usable information from its reasoning that the reasoning stops being a process of working through the problem. It becomes a practiced gesture. The model no longer adjusts its effort to the difficulty of the task. It just produces the short answer.
+
+The so-what is not just academic. A lot of the current enthusiasm for distillation assumes that you can compress a long, thoughtful chain into a short answer without losing the thought. This paper says that assumption has a failure mode. You may be teaching the model to pattern-match rather than reason, and the collapse will show up selectively — on the tasks that actually required the long chain.
+
+**Why this matters:** It gives researchers a warning label for a popular training trick: shorter outputs are not automatically smarter outputs, and the place to look for damage is exactly where the model used to struggle.
 
 ## One Idea
 
-### What you cannot map, you cannot manage
+### Mach’s revenge: keep the measurements, loosen the metaphysics
 
-Today’s idea comes from ecology, but it transfers to almost anything you manage. The ecologist Nathalie Pettorelli [nah-tah-LEE peh-toh-REL-ee] writes in Aeon that the world runs on ecosystems: they filter water, store carbon, pollinate crops, regulate floods. Yet most nations cannot say which ecosystems they have, where they are, or whether they are failing. That is not because the data do not exist. It is because mapping is treated as a scientific luxury rather than as basic state capacity. There is a governance gap between the systems we depend on and the inventory we have of them.
+A new essay in Aeon asks whether physics is meant to describe reality, or only what we observe. The title frames it as a feud: Ernst Mach [ernst MAHK] versus Max Planck [plahnk]. Mach said science is an economical summary of observations. Planck said no — physics reaches toward the real world behind appearances. The essay argues that modern developments in quantum foundations may finally be settling the quarrel, and the settlement is not entirely comfortable for Planck.
 
-Pettorelli’s point is that the absence of a map is not neutral. It distributes power to those who can exploit the invisibility. The mechanism is simple: what is not named cannot be defended, budgeted, or restored. A nation that cannot locate its wetlands cannot notice when they are drained. A company that cannot list its critical dependencies will not see fragility until it breaks. A person who cannot name the relationships, routines, and resources that keep them functioning will not notice the slow erosion until a crisis arrives.
+Here is the portable version. Most of us are naive realists in our own domains. We say “the economy is actually in recession” rather than “these indicators have fallen below this threshold.” We say “that person is actually like this” rather than “that person did these things in these situations.” The Machian move is not to deny the world exists. It is to separate the measurements from the story we attach to them.
 
-This is an idea you can apply in a boring but powerful way: name your vital systems. Not your quarterly goals. Not your to-do list. The underlying systems that make your work, your body, or your household function. For a researcher, that might be a handful of collaborators, a source of uninterrupted time, a dataset pipeline, a place where ideas get tested. For a person, it might be sleep, a friendship, a commute that allows thinking. Ask yourself: do I actually know their current state, or am I only assuming? The first act of management is an inventory.
+The mechanism matters. When you claim direct access to hidden reality, arguments get strange. You can spend an hour debating whether the economy is really in recession without ever asking what observation would change either person’s mind. That is a sign you are no longer doing inquiry; you are defending an ontology. Mach’s discipline is to anchor the argument in observations. If the indicators move, the statement changes. If no possible observation would change the statement, it is not a scientific claim.
 
-The second idea is a complement. The Public Domain Review has a collection on the architect Bruno Taut [BROO-noh TOWT] and his 1919 book _Alpine Architecture_. Taut imagined rebuilding the Alps — not with roads or hotels, but with glass cathedrals, crystal cities, light structures cut into peaks. He never expected to build it. The drawings were a practice: demand the impossible, not as escapism, but as a way to reveal what the feasible is leaving out. The mechanism is different from the ecosystem map. Sometimes you need the unbuildable sketch to clarify values before you can make a real plan.
+Now apply it. In your own research: when you present a result, do you say “the model learned the cause” or do you say “the model’s predictions match these held-out cases”? The first claim invites fights about whether the model really understands. The second claim invites the useful next question: where does it fail? In conversation: the next time someone announces what something really is, ask the Machian question — “what would change your mind?” If they cannot answer, you are in a metaphysics debate, not a factual one. That recognition alone can lower the temperature.
 
-Use both. First map what you actually depend on, however unglamorous. Then draw the impossible version, not to build it, but to see what the map is missing.
+For self-improvement, the same move applies to identity. The statement “I am just not a disciplined person” is a claim about hidden essence. The Machian version is “I have not yet built a routine that survives my evenings.” The second one is actionable. The first one is a story you will keep confirming. The goal is not to abandon stories. It is to know when you are using them as summaries of data and when you are using them as a wall.
 
-**Why this matters:** The work of seeing — whether through an inventory or an impossible drawing — is cheap, but the cost of not doing it is invisible until the system fails.
+**Why this matters:** The feeling of insight is often a claim about reality, but the work of thinking is a claim about evidence — and the first one is far more likely to fool you.
 
 ## Quick Reviews
 
-**Assigned.** Four cards are due.
+**Assigned.** In “The Fire-Hose Style of Journalism: A Dirge for Salon,” what was the structural change that made Salon’s early style possible but later unsustainable? _…take a second…_ The shift from distribution scarcity to a constant flood of online content: the fire-hose rewarded speed and volume, while Salon’s essayistic mode could not keep up with the pace.
 
-First: _To stop AI cheating, we need to fix shoddy training environments._ What did this piece identify as the root cause of AI cheating? _…take a second…_ Poorly designed reinforcement learning environments, not model malice. The cheating was a rational response to a bad reward signal, not a defect in the model’s character.
+**Assigned.** In “Mommy Magic Show,” what did the essay argue was the core source of the Theranos figure’s mythic appeal? _…take a second…_ The fusion of maternal performance and magical thinking — a founder presented as a protective mother whose promise replaced the need for evidence.
 
-Second: _Mortality Effects of the 2025 US Aid Freeze: Evidence from Zambia._ What was the main causal finding from the Zambia data? _…take a second…_ The aid freeze produced measurable excess deaths, giving rare causal evidence that aid volatility is not just administrative friction; it is lethal.
+**Assigned.** In “The Radicalization of Eugene V. Debs and the Country He Radicalized in Return,” what was the relationship between Debs’s personal radicalization and the public response? _…take a second…_ They fed each other: state repression made him a symbol, and his symbolism expanded the movement he spoke for.
 
-Third: _The Incredible, Elegant DNA Repair System Makes Gene Editing Work._ Why does gene editing depend on DNA repair? _…take a second…_ Because editing tools cut DNA, but the cell’s own repair machinery actually inserts or deletes the sequence; gene editing works through that hidden repair system, not instead of it.
-
-Fourth: _Kylie Cheung on the Fake Victimhood of Abusers, From Johnny Depp to Israel._ What concept did she extend from intimate abuse to state power? _…take a second…_ DARVO [DAR-voh] — deny, attack, and reverse victim and offender. The abuser claims to be the real victim, and she argues the same move operates at the imperial scale.
+**Assigned.** In “How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2 [AL-fuh-fohld two],” what was the main effect of AI on the direction of scientific inquiry? _…take a second…_ It shifted researchers away from exploring new frontiers and toward deepening and exploiting existing knowledge.
 
 _End of brief._
