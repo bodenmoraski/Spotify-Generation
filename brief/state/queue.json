@@ -9430,7 +9430,7 @@
         "2026-12-13",
         "2027-01-01"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "gnews_world_ke"
@@ -9447,7 +9447,7 @@
         "2026-12-13",
         "2027-01-01"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "gnews_world_br"
@@ -9464,7 +9464,7 @@
         "2026-12-13",
         "2027-01-01"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Pitchfork"
@@ -9498,7 +9498,7 @@
         "2026-12-13",
         "2027-01-01"
       ],
-      "reviews_done": 0,
+      "reviews_done": 1,
       "retired": false,
       "missed": false,
       "source": "Aeon"
@@ -11457,6 +11457,159 @@
       "retired": false,
       "missed": false,
       "source": "Quanta Magazine"
+    },
+    {
+      "id": "61d06157f9aa091850fa181dbb4034d6b6923019",
+      "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to make a deal",
+      "one_line": "Ongoing war diplomacy; notable but incremental, no new argument or reframing.",
+      "ingested_date": "2026-12-13",
+      "review_dates": [
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-20",
+        "2026-12-29",
+        "2027-01-17"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gdelt_geopolitics"
+    },
+    {
+      "id": "8a61b4dad7ca1a98debea9d3bc159e3b73e24e4e",
+      "title": "W.African bloc backs new ties with breakaway Sahel juntas, as hopes of return fade - Africa - World",
+      "one_line": "Regional realignment in West Africa; notable but incremental diplomatic news.",
+      "ingested_date": "2026-12-13",
+      "review_dates": [
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-20",
+        "2026-12-29",
+        "2027-01-17"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_ke"
+    },
+    {
+      "id": "00b230d6f2fdac710fd930a493549b9ea9047b88",
+      "title": "Russia and Ukraine to Observe Holiday Ceasefire, Undertake Prisoner Exchange",
+      "one_line": "Ceasefire headline is timely but thin on analysis or reframing.",
+      "ingested_date": "2026-12-13",
+      "review_dates": [
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-20",
+        "2026-12-29",
+        "2027-01-17"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_in"
+    },
+    {
+      "id": "03b01b9070bb01a46133ed474025a9a0243b7fe8",
+      "title": "Novo chanceler de Israel chama autores de agressões contra palestinos de 'criminosos' e critica diplomacia do país: 'Catastrófica'",
+      "one_line": "New Israeli FM's rhetoric is notable but thin, incremental diplomatic news.",
+      "ingested_date": "2026-12-13",
+      "review_dates": [
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-20",
+        "2026-12-29",
+        "2027-01-17"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "gnews_world_br"
+    },
+    {
+      "id": "08f15fd70c8ae21b019e9af5e753c381dd5f036e",
+      "title": "Lit Hub Weekly: December 7 – 11, 2026",
+      "one_line": "Link roundup of literary miscellany; no single argument, mostly aggregation.",
+      "ingested_date": "2026-12-13",
+      "review_dates": [
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-20",
+        "2026-12-29",
+        "2027-01-17"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Literary Hub"
+    },
+    {
+      "id": "f2b9aa7b718c8e6e5b36b9e3a7f424ce82747f22",
+      "title": "Sunday assorted links",
+      "one_line": "Link roundup; no single argument, mostly pointer aggregation.",
+      "ingested_date": "2026-12-13",
+      "review_dates": [
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-20",
+        "2026-12-29",
+        "2027-01-17"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Marginal Revolution"
+    },
+    {
+      "id": "4813f9c93e4f0c3124bc3b0a74c33b08fcd288e6",
+      "title": "Two-Stage Manifold Condensation and Re-Expansion: A Geometric Account of Emergence in Pre-Training",
+      "one_line": "Geometric two-stage account of emergence, with strong replication and R² evidence.",
+      "ingested_date": "2026-12-13",
+      "review_dates": [
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-20",
+        "2026-12-29",
+        "2027-01-17"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "arxiv_cs"
+    },
+    {
+      "id": "19ab29b212c6f39167d35077eaf930f84c27964e",
+      "title": "The Search for Intelligent Aliens Has Yielded Nothing. Is Hostile AI to Blame?",
+      "one_line": "Provocative reframing of the Fermi paradox via AI risk; thin excerpt though.",
+      "ingested_date": "2026-12-13",
+      "review_dates": [
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-20",
+        "2026-12-29",
+        "2027-01-17"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "Nautilus"
+    },
+    {
+      "id": "b646abf40dc990a6c34f8d9ab7cc9448f62ac79b",
+      "title": "Reproducing 28 Blacklight pseudorandom \"data\" findings",
+      "one_line": "AI-detected fabricated data in top journals reframes trust in peer review and science.",
+      "ingested_date": "2026-12-13",
+      "review_dates": [
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-20",
+        "2026-12-29",
+        "2027-01-17"
+      ],
+      "reviews_done": 0,
+      "retired": false,
+      "missed": false,
+      "source": "LessWrong"
     }
   ]
 }
